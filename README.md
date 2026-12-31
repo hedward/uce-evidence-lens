@@ -1,8 +1,9 @@
 # UCE Evidence Lens
 
-**Version `1.1.4`** improves bundled file chronology and checks additional
-public declarations. A matching digest for an unqualified declaration still
-requires review. The historical submitted v1.0.0 source commit, artifact and
+**Version `1.1.5`** accepts complete CbyUCE dashboard JSON exports. Paste the
+download to inspect its manifest. Lens checks that the references agree
+and excludes the dashboard summary and reconstructed transaction details
+from verification. The historical submitted v1.0.0 source commit, artifact and
 published evidence remain preserved. See the
 [publisher compatibility contract](docs/MANIFEST-COMPATIBILITY.md) for the
 verification limits and the [release checks](docs/RELEASE-QA.md) for test coverage.
@@ -16,7 +17,7 @@ UCE Evidence Lens is a new, independent reference verifier developed by Copyrigh
 ## What it does
 
 - Loads the registered UCE Evidence Lens logo-and-tagline record as its bundled demonstration, with the exact public PNG and raw manifest available for inspection.
-- Accepts a public CbyUCE verification URL/hash, an Arweave manifest URL, or pasted public JSON.
+- Accepts a public CbyUCE verification URL/hash, an Arweave manifest URL, or pasted public JSON, including CbyUCE dashboard exports.
 - Validates untrusted records into a conservative schema and renders values as text.
 - Separates browser-performed checks from server-reported results and recorded assertions.
 - Verifies the public example's ES256 compact JWS only against a reviewed P-256 key pinned in the application's trusted platform-key registry; record-selected keys cannot establish trust.
@@ -161,12 +162,12 @@ serve the dedicated HTML pages at their intended paths.
 ## Historical v1.0.0 release evidence
 
 The footer continues to use the published historical evidence route
-`https://uceevidencelens.com/evidence/v1.0.0`. No v1.1.4 UCE record exists, so
+`https://uceevidencelens.com/evidence/v1.0.0`. No v1.1.5 UCE record exists, so
 the application does not infer an evidence URL from its package version. The
-footer identifies the application as release 1.1.4 and states that the linked
+footer identifies the application as release 1.1.5 and states that the linked
 v1.0.0 evidence does not cover this release.
 
-Creating a v1.1.4 record or redirect requires separate approval and is not
+Creating a v1.1.5 record or redirect requires separate approval and is not
 implied by publishing the application. Run
 `npm run release:artifact` from a clean committed worktree to verify the project
 and create the deterministic site ZIP for registration. See the
@@ -177,7 +178,7 @@ redirect, deployment, and tagging sequence.
 
 The UCE Evidence Lens Covered Software is licensed under the [Mozilla Public License 2.0](LICENSE). The authoritative UCE Mark, associated names and marks, and the bundled logo-and-tagline artwork are treated separately and are not licensed under MPL-2.0. Their limited authorized use in this project is documented in [Notice](NOTICE.md) and [Trademarks](TRADEMARKS.md).
 
-The submitted v1.0.0 and its evidence remain separate from release `1.1.4`.
+The submitted v1.0.0 and its evidence remain separate from release `1.1.5`.
 Deployment-specific verification is recorded in [release QA](docs/RELEASE-QA.md).
 
 See [Publication Readiness](docs/PUBLICATION-READINESS.md), [License Recommendation](docs/LICENSE-RECOMMENDATION.md), [Notice](NOTICE.md), and [Trademarks](TRADEMARKS.md).

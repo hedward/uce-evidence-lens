@@ -6,7 +6,9 @@ import { renderApp } from "../../src/components/render";
 import { DEMO_RECORD_ID } from "../../src/records/demo";
 import type { FetchLike } from "../../src/records/loader";
 import { parseRecipientRecordHash } from "../../src/records/recipient-link";
+import { createVerificationReport } from "../../src/reports/verification-report";
 import type { EvidenceCheck } from "../../src/types/record";
+import { createToolDefinitions } from "../../src/webmcp/register";
 import { validPublicResponse } from "../fixtures/public-record";
 
 const publicId = validPublicResponse.manifest.hashes.manifestHash;
@@ -277,6 +279,57 @@ describe("approachable inspection workflows", () => {
     expect(
       find<HTMLButtonElement>(root, "#download-report-button").disabled,
     ).toBe(false);
+    expect(fetcher).not.toHaveBeenCalled();
+  });
+
+  it("uses only the pasted dashboard manifest in the UI, WebMCP and report", async () => {
+    const fetcher = publicFetcher();
+    const controller = new AppController(
+      fetcher,
+      async () => unavailableChronology,
+    );
+    const root = mount(controller);
+    find<HTMLDetailsElement>(root, "#paste-panel").open = true;
+    const { manifest, verification } = validPublicResponse;
+    find<HTMLTextAreaElement>(root, "#record-json").value = JSON.stringify({
+      summary: {
+        cryptographicHash: publicId,
+        verificationUrl: `https://untrusted.example/verify/${publicId}`,
+        workTitle: "Untrusted heading",
+        verification,
+      },
+      technicalDetails: manifest,
+    });
+    find<HTMLButtonElement>(root, "#validate-json-button").click();
+    await waitForCompletedChecks(controller);
+    expect(find(root, "#record-heading").textContent).toBe(manifest.work.title);
+    expect(find(root, ".compatibility-notes").textContent).toMatch(
+      /summary.*unverified/,
+    );
+    expect(root.querySelector("#recipient-link")).toBeNull();
+    const tools = createToolDefinitions(controller);
+    const summary = tools.find(
+      (tool) => tool.name === "get_uce_record_summary",
+    )!;
+    expect(await summary.execute({})).toMatchObject({
+      structuredResult: controller.summary(),
+    });
+    const report = createVerificationReport(controller.getState());
+    const tool = tools.find(
+      (tool) => tool.name === "get_uce_verification_report",
+    )!;
+    expect(await tool.execute({})).toMatchObject({
+      structuredResult: {
+        recordBinding: report.recordBinding,
+        coverage: report.coverage,
+        checks: report.checks,
+      },
+    });
+    expect(report.recordBinding.manifestHash).toBe(publicId);
+    expect(report.recheckLink).toBeUndefined();
+    expect(JSON.stringify(report)).not.toMatch(
+      /untrusted|server_verification_claim/i,
+    );
     expect(fetcher).not.toHaveBeenCalled();
   });
 

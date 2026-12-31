@@ -1,5 +1,19 @@
 # Candidate accessibility, browser and PDF checks
 
+## Dashboard export release checks (1.1.5)
+
+Use a Standard and an Extended download from the CbyUCE dashboard. Paste
+each complete export and compare the checks with the underlying manifest.
+Confirm that the screen discloses the excluded summary and reconstructed
+transaction details. Compare the WebMCP report and the saved JSON report.
+A mismatched summary hash or transaction must fail. Summary claims must
+never upgrade a result or trigger a fetch.
+
+Repeat these checks on the hosted preview and the public site. Exercise
+the public verification URLs from the production origin, both direct
+Arweave links, matching and mismatching local files, mobile layout and
+the historical evidence link. See the [publisher review](MANIFEST-COMPATIBILITY.md#cbyuce-dashboard-exports-december-30-2026).
+
 ## December 30, 2026 release checks (1.1.4)
 
 The first hosted preview matched the expected outcomes for two public

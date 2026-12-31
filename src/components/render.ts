@@ -549,7 +549,7 @@ function loader(
       id: "record-json",
       rows: "5",
       placeholder:
-        "Paste a public manifest or { manifest, verification } JSON response",
+        "Paste a public manifest, verification response, or CbyUCE dashboard JSON export",
       spellcheck: "false",
       "aria-describedby":
         fieldError === "json"
