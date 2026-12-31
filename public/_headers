@@ -10,6 +10,9 @@
   X-Permitted-Cross-Domain-Policies: none
   ! Access-Control-Allow-Origin
 
-# Vite fingerprints production assets, so repeat visits may cache them safely.
+# During a rollout the app shell can briefly answer a request for a new file.
+# Revalidate the response before reusing it, including on the old asset path.
+/static/*
+  Cache-Control: public, max-age=0, must-revalidate
 /assets/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=0, must-revalidate

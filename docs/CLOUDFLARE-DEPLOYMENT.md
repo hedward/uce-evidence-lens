@@ -57,7 +57,7 @@ Git-connected Pages projects accept private repositories, so the repository may 
 - an explicit same-origin `tools` Permissions Policy;
 - anti-framing, MIME-sniffing, referrer, permissions, and HTTPS protections;
 - removal of Cloudflare Pages' default wildcard CORS header because this site is not a public API;
-- long-lived browser caching only for Vite's fingerprinted `/assets/*` files.
+- revalidation of compiled files under `/static/*` and the previous `/assets/*` path.
 
 Do not add `Access-Control-Allow-Credentials`. Do not add CORS headers to Evidence Lens as a workaround for reading CbyUCE: the server returning a resource controls whether browsers may expose that response.
 
@@ -72,6 +72,8 @@ curl -fsS --max-time 20 "$UCE_LENS_ORIGIN/" | grep -F "UCE Evidence Lens"
 ```
 
 Confirm that the first response contains the CSP, `Origin-Agent-Cluster: ?1`, `Permissions-Policy` with `tools=(self)`, `Referrer-Policy: no-referrer`, HSTS, `X-Content-Type-Options: nosniff`, and `X-Frame-Options: DENY`. Confirm that it does not expose `Access-Control-Allow-Origin: *`.
+
+Check the exact script and stylesheet URLs referenced by the public HTML in a fresh browser. Verify their response types and compare the response bytes with the build. A successful status alone can hide a cached HTML fallback on a script URL. Test the canonical hostname as well as the preview. Avoid requesting a new asset from production until the live HTML references it.
 
 Then test in ChatGPT's in-app browser and WebMCP-enabled Chrome:
 
