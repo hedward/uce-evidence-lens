@@ -477,3 +477,26 @@ valid registry verifies the signature, the mismatch applies only to that set.
 It cannot distinguish a removed key from an altered signature. Publisher
 flags remain reported assertions. This exercise leaves the hybrid
 qualification list empty and makes no live issuance or deployment claim.
+
+### Alpha candidate review, December 30, 2026
+
+The CbyUCE candidate at `ff876e7b089d33041ed50f7e88e39262ee56d46a`
+descends from the UCE Persona integration at `b8f9ff4`. The Alpha
+preparation changes keep the training choice consistent through retries and
+downloads. They do not introduce another signed format. The Lens preview
+uses the routing changes at `662a46b` on top of `633ffab`.
+
+A public Alpha Extended 1.1.0 response with a revised fingerprint declaration
+was tested by pasting the JSON. The two applications produced identical
+canonical bytes and the recorded digest. The separate ES256 test used the
+existing trusted key. Changing the declaration broke the digest match and
+changing the signature failed the signature check. Neither a private file
+nor its fingerprint kit was used.
+
+The UI, WebMCP and downloaded report still withhold both independent passes
+for this additional declaration. The projected digest is available in the
+report. Pasted JSON supplies no independent record identifier. Do not treat
+the publisher's two positive flags as independent results. Retain the
+qualification gate pending an approved public regression fixture and
+production review. No change to trusted origins, keys or hybrid eligibility
+is part of this preview.
