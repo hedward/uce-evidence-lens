@@ -1,4 +1,5 @@
 import { demoRecord, DEMO_RECORD_ID, DEMO_VERIFICATION_URL } from "./demo";
+import { base64UrlToBytes } from "../verification/crypto";
 import { parseUceRecord } from "./parser";
 import type { UceRecord } from "../types/record";
 import {
@@ -86,6 +87,25 @@ async function readBoundedText(
   return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
 }
 
+// Arweave isolates each transaction on a lowercase, unpadded Base32 host.
+// Derive the destination from the validated transaction ID, never a response body.
+function transactionUrl(txId: string): URL {
+  const alphabet = "abcdefghijklmnopqrstuvwxyz234567";
+  let label = "";
+  let bits = 0;
+  let buffer = 0;
+  for (const byte of base64UrlToBytes(txId)) {
+    buffer = (buffer << 8) | byte;
+    bits += 8;
+    while (bits >= 5) {
+      bits -= 5;
+      label += alphabet[(buffer >>> bits) & 31];
+    }
+  }
+  if (bits) label += alphabet[(buffer << (5 - bits)) & 31];
+  return new URL(`https://${label}.arweave.net/${txId}`);
+}
+
 async function fetchJson(
   url: URL,
   fetcher: FetchLike,
@@ -98,13 +118,29 @@ async function fetchJson(
     controller.abort();
   }, 10_000);
   try {
-    const response = await fetcher(url, {
+    const options: RequestInit = {
       method: "GET",
       headers: { Accept: "application/json" },
       signal: controller.signal,
       credentials: "omit",
       referrerPolicy: "no-referrer",
-    });
+    };
+    let response = await fetcher(url, options);
+    // Some gateways return 302 without a usable Location header. Retry once
+    // under the original deadline, with no further redirects.
+    if (
+      expectedArweaveTxId &&
+      response.status === 302 &&
+      !response.redirected &&
+      (!response.url || response.url === url.href) &&
+      !response.headers.has("location")
+    ) {
+      void response.body?.cancel().catch(() => undefined);
+      response = await fetcher(transactionUrl(expectedArweaveTxId), {
+        ...options,
+        redirect: "error",
+      });
+    }
     if (!response.ok)
       throw new PublicRecordError(
         `Public source returned HTTP ${response.status}.`,

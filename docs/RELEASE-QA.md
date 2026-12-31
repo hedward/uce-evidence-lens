@@ -1,5 +1,25 @@
 # Candidate accessibility, browser and PDF checks
 
+## December 30, 2026 release checks (1.1.4)
+
+The first hosted preview matched the expected outcomes for two public
+CbyUCE records and twelve pasted Alpha responses. The screen, WebMCP report
+and downloaded report agreed. The additional fingerprint declaration
+remains outside independent pass coverage. See the
+[compatibility review](MANIFEST-COMPATIBILITY.md#alpha-candidate-review-december-30-2026).
+
+A separate live retrieval check reproduced HTTP 302 without a Location
+header on the public Standard and Extended Arweave URLs. Both transaction
+subdomains served their manifests. For this specific response, the loader
+now derives the Arweave subdomain from the original transaction ID. It
+ignores the response body and allows a single retry with the same timeout,
+size bound and transaction checks. The retry refuses further redirects.
+
+Before merging, repeat the hosted comparison on the final revision. Check
+both direct Arweave URLs against their reviewed manifest hashes and verify
+all eight WebMCP tools in Chrome. After deployment, repeat the comparison
+and test live CbyUCE loading from the production origin.
+
 ## October 4 homepage integration callout (1.1.3)
 
 The homepage now highlights the ChatGPT developer preview, published Claude
