@@ -1,3 +1,7 @@
+import {
+  hasSnapshot,
+  hasTrainingSnapshot,
+} from "../verification/current-claims";
 import type { UceRecord, VerificationSnapshot } from "../types/record";
 import { isPlainObject } from "../security/untrusted";
 import { listAssertions } from "../verification/evidence";
@@ -236,7 +240,11 @@ export function renderDeclarations(
     coverage.append(
       element(
         "p",
-        "The rights policy and AI disclosures shown here are outside the reviewed Standard hash coverage. A signature pass does not validate these fields.",
+        record.publicManifest && hasTrainingSnapshot(record.publicManifest)
+          ? "This record contains an AI training snapshot. Compare its two values with the displayed policy and review the content check. A signature over the digest alone cannot verify this declaration."
+          : record.publicManifest && hasSnapshot(record.publicManifest)
+            ? "The claimant snapshot records work, license and AI disclosure values. Check the comparison result before relying on displayed copies. The Standard digest excludes the top-level AI training flags."
+            : "The rights policy and AI disclosures shown here are outside the reviewed Standard hash coverage. A signature pass does not validate these fields.",
       ),
     );
   }
@@ -315,6 +323,18 @@ export function renderDeclarations(
         "declaration-policy-values",
         "Exact recorded policy values and notices",
         exactValues(policyValue, "manifest.policy"),
+      ),
+    );
+  }
+  if (raw && hasTrainingSnapshot(raw)) {
+    policyCard.append(
+      disclosure(
+        "declaration-training-values",
+        "Recorded training snapshot",
+        exactValues(
+          object(raw.attestations).aiTrainingRestrictions,
+          "manifest.attestations.aiTrainingRestrictions",
+        ),
       ),
     );
   }

@@ -1,0 +1,990 @@
+{
+  "publisherRevision": "b8f9ff4d7dddcd724af52c665a29ab790f8fdf2f",
+  "records": [
+    {
+      "id": "1.0.0-claim-particulars-v1",
+      "kind": "synthetic-unsigned-hash-only",
+      "manifest": {
+        "schema": "uce.evidence.manifest",
+        "schemaVersion": "1.0.0",
+        "manifestVersion": 1,
+        "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+        "generatedBy": {
+          "application": "CbyUCE Evidence Manifest System",
+          "applicationId": "CBYUCE",
+          "version": "1.0.0",
+          "generatedAt": "2026-12-30T17:02:00.000Z"
+        },
+        "work": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary"
+        },
+        "files": [
+          {
+            "bytes": 48,
+            "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "filename": "synthetic-example.txt",
+            "mimeType": "text/plain",
+            "extension": ".txt",
+            "fileCategory": "DOCUMENT",
+            "extensionMatchesMimeType": true,
+            "formatValidated": true
+          }
+        ],
+        "hashes": {
+          "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "manifestHash": "eb10aa0c7871f1d28dbbbb8f5bacab3c217fc85427f98c46b8cc06b26fb64c2c",
+          "algorithm": "sha256",
+          "canonicalization": "RFC8785"
+        },
+        "identity": {
+          "assurance": {
+            "level": "IAL1",
+            "methods": ["authenticated_account"],
+            "verifiedAt": "2026-12-30T17:02:00.000Z"
+          }
+        },
+        "aiProvenance": {
+          "isAIAssisted": true,
+          "disclosedAt": "2026-12-30T17:02:00.000Z",
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+        },
+        "policy": {
+          "aiOptOut": true,
+          "doNotTrain": true,
+          "policyVersion": "1.0.0",
+          "effectiveAt": "2026-12-30T17:01:00.000Z",
+          "license": "CC Attribution NonCommercial (CC BY-NC)",
+          "robotsMeta": "noai, noimageai",
+          "rights": "TDM-RESERVED"
+        },
+        "anchors": {
+          "arweave": {
+            "txId": ""
+          },
+          "fileStorage": {
+            "provider": "arweave",
+            "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+          }
+        },
+        "audit": [
+          {
+            "event": "upload",
+            "at": "2026-12-30T17:00:00.000Z",
+            "by": "creator"
+          },
+          {
+            "event": "file.stored",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system",
+            "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "provider": "arweave"
+          },
+          {
+            "event": "manifest.generated",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system"
+          }
+        ],
+        "attestations": {
+          "claimantAdoption": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+            "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+            "acceptedAt": "2026-12-30T17:01:00.000Z",
+            "claimParticulars": {
+              "version": 1,
+              "copyright": {
+                "title": "Synthetic example - Café by the river",
+                "authorName": "Example Creator",
+                "creationDate": "2026-12-28",
+                "creationMode": "written",
+                "workCategory": "literary",
+                "rightsDeclaration": "cc_by_nc",
+                "ownershipBasis": "authorized_representative",
+                "authorityDetails": "Synthetic submission for Example Creator.",
+                "preexistingMaterial": "A fictional place name.",
+                "newMaterial": "The descriptive text.",
+                "isAIAssisted": true,
+                "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+                "isWorkMadeForHire": false
+              },
+              "work": {
+                "title": "Synthetic example - Café by the river",
+                "authorName": "Example Creator",
+                "creationDate": "2026-12-28",
+                "creationMode": "written",
+                "workCategory": "literary"
+              },
+              "aiProvenance": {
+                "isAIAssisted": true,
+                "disclosedAt": "2026-12-30T17:02:00.000Z",
+                "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+              },
+              "license": "CC Attribution NonCommercial (CC BY-NC)"
+            }
+          },
+          "publicPermanence": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+            "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+            "acceptedAt": "2026-12-30T17:01:00.000Z"
+          }
+        },
+        "signatures": {
+          "platformSignature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IlNZTlRIRVRJQyIsInR5cCI6IkpXUyIsInVjZUNsYWltUGFydGljdWxhcnMiOiJjbGFpbS1wYXJ0aWN1bGFycy12MSJ9.6xCqDHhx8dKNu7uPW6yrPCF_yFQn-YxGuMwGsm-2TCw.UNSIGNED",
+          "platformPublicKeyRef": "SYNTHETIC",
+          "platformKeyKid": "SYNTHETIC"
+        }
+      },
+      "expected": {
+        "profile": "claim-particulars-v1",
+        "serializer": "standard-ecmascript-v1",
+        "preimage": {
+          "schema": "uce.evidence.manifest",
+          "schemaVersion": "1.0.0",
+          "files": [
+            {
+              "bytes": 48,
+              "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+            }
+          ],
+          "hashes": {
+            "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "algorithm": "sha256",
+            "canonicalization": "RFC8785"
+          },
+          "identity": {
+            "assurance": {
+              "level": "IAL1",
+              "methods": ["authenticated_account"],
+              "verifiedAt": "2026-12-30T17:02:00.000Z"
+            }
+          },
+          "anchors": {
+            "arweave": {
+              "txId": ""
+            }
+          },
+          "audit": [],
+          "attestations": {
+            "claimantAdoption": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+              "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+              "acceptedAt": "2026-12-30T17:01:00.000Z",
+              "claimParticulars": {
+                "version": 1,
+                "copyright": {
+                  "title": "Synthetic example - Café by the river",
+                  "authorName": "Example Creator",
+                  "creationDate": "2026-12-28",
+                  "creationMode": "written",
+                  "workCategory": "literary",
+                  "rightsDeclaration": "cc_by_nc",
+                  "ownershipBasis": "authorized_representative",
+                  "authorityDetails": "Synthetic submission for Example Creator.",
+                  "preexistingMaterial": "A fictional place name.",
+                  "newMaterial": "The descriptive text.",
+                  "isAIAssisted": true,
+                  "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+                  "isWorkMadeForHire": false
+                },
+                "work": {
+                  "title": "Synthetic example - Café by the river",
+                  "authorName": "Example Creator",
+                  "creationDate": "2026-12-28",
+                  "creationMode": "written",
+                  "workCategory": "literary"
+                },
+                "aiProvenance": {
+                  "isAIAssisted": true,
+                  "disclosedAt": "2026-12-30T17:02:00.000Z",
+                  "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+                },
+                "license": "CC Attribution NonCommercial (CC BY-NC)"
+              }
+            },
+            "publicPermanence": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+              "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+              "acceptedAt": "2026-12-30T17:01:00.000Z"
+            }
+          },
+          "signatures": {
+            "platformSignature": "",
+            "platformPublicKeyRef": "dev-platform-key"
+          }
+        },
+        "canonical": "{\"anchors\":{\"arweave\":{\"txId\":\"\"}},\"attestations\":{\"claimantAdoption\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"claimParticulars\":{\"aiProvenance\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"disclosedAt\":\"2026-12-30T17:02:00.000Z\",\"isAIAssisted\":true},\"copyright\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"authorName\":\"Example Creator\",\"authorityDetails\":\"Synthetic submission for Example Creator.\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"isAIAssisted\":true,\"isWorkMadeForHire\":false,\"newMaterial\":\"The descriptive text.\",\"ownershipBasis\":\"authorized_representative\",\"preexistingMaterial\":\"A fictional place name.\",\"rightsDeclaration\":\"cc_by_nc\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"},\"license\":\"CC Attribution NonCommercial (CC BY-NC)\",\"version\":1,\"work\":{\"authorName\":\"Example Creator\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"}},\"text\":\"I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.\",\"textHash\":\"ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196\",\"version\":\"1.3.1\"},\"publicPermanence\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"text\":\"I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.\",\"textHash\":\"b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746\",\"version\":\"1.3.1\"}},\"audit\":[],\"files\":[{\"bytes\":48,\"sha256\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"}],\"hashes\":{\"algorithm\":\"sha256\",\"canonicalization\":\"RFC8785\",\"merkleRoot\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"},\"identity\":{\"assurance\":{\"level\":\"IAL1\",\"methods\":[\"authenticated_account\"],\"verifiedAt\":\"2026-12-30T17:02:00.000Z\"}},\"schema\":\"uce.evidence.manifest\",\"schemaVersion\":\"1.0.0\",\"signatures\":{\"platformPublicKeyRef\":\"dev-platform-key\",\"platformSignature\":\"\"}}",
+        "canonicalUtf8Hex": "7b22616e63686f7273223a7b2261727765617665223a7b2274784964223a22227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c22636c61696d506172746963756c617273223a7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c2276657273696f6e223a312c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d2c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c226175646974223a5b5d2c2266696c6573223a5b7b226279746573223a34382c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22312e302e30222c227369676e617475726573223a7b22706c6174666f726d5075626c69634b6579526566223a226465762d706c6174666f726d2d6b6579222c22706c6174666f726d5369676e6174757265223a22227d7d",
+        "sha256": "eb10aa0c7871f1d28dbbbb8f5bacab3c217fc85427f98c46b8cc06b26fb64c2c"
+      }
+    },
+    {
+      "id": "2.0.0-claim-particulars-v1",
+      "kind": "synthetic-unsigned-hash-only",
+      "manifest": {
+        "schema": "uce.evidence.manifest",
+        "schemaVersion": "2.0.0",
+        "manifestVersion": 1,
+        "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+        "generatedBy": {
+          "application": "CbyUCE Evidence Manifest System",
+          "applicationId": "CBYUCE",
+          "version": "1.0.0",
+          "generatedAt": "2026-12-30T17:02:00.000Z"
+        },
+        "work": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary"
+        },
+        "files": [
+          {
+            "bytes": 48,
+            "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "filename": "synthetic-example.txt",
+            "mimeType": "text/plain",
+            "extension": ".txt",
+            "fileCategory": "DOCUMENT",
+            "extensionMatchesMimeType": true,
+            "formatValidated": true
+          }
+        ],
+        "hashes": {
+          "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "manifestHash": "486fb6c5989cb5959542a47abaabcef7df8872109dbd9102523df202d855d0e2",
+          "algorithm": "sha256",
+          "canonicalization": "RFC8785"
+        },
+        "identity": {
+          "assurance": {
+            "level": "IAL1",
+            "methods": ["authenticated_account"],
+            "verifiedAt": "2026-12-30T17:02:00.000Z"
+          }
+        },
+        "aiProvenance": {
+          "isAIAssisted": true,
+          "disclosedAt": "2026-12-30T17:02:00.000Z",
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+        },
+        "policy": {
+          "aiOptOut": true,
+          "doNotTrain": true,
+          "policyVersion": "1.0.0",
+          "effectiveAt": "2026-12-30T17:01:00.000Z",
+          "license": "CC Attribution NonCommercial (CC BY-NC)",
+          "robotsMeta": "noai, noimageai",
+          "rights": "TDM-RESERVED"
+        },
+        "anchors": {
+          "arweave": {
+            "txId": ""
+          },
+          "fileStorage": {
+            "provider": "arweave",
+            "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+          }
+        },
+        "audit": [
+          {
+            "event": "upload",
+            "at": "2026-12-30T17:00:00.000Z",
+            "by": "creator"
+          },
+          {
+            "event": "file.stored",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system",
+            "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "provider": "arweave"
+          },
+          {
+            "event": "manifest.generated",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system"
+          }
+        ],
+        "attestations": {
+          "claimantAdoption": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+            "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+            "acceptedAt": "2026-12-30T17:01:00.000Z",
+            "claimParticulars": {
+              "version": 1,
+              "copyright": {
+                "title": "Synthetic example - Café by the river",
+                "authorName": "Example Creator",
+                "creationDate": "2026-12-28",
+                "creationMode": "written",
+                "workCategory": "literary",
+                "rightsDeclaration": "cc_by_nc",
+                "ownershipBasis": "authorized_representative",
+                "authorityDetails": "Synthetic submission for Example Creator.",
+                "preexistingMaterial": "A fictional place name.",
+                "newMaterial": "The descriptive text.",
+                "isAIAssisted": true,
+                "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+                "isWorkMadeForHire": false
+              },
+              "work": {
+                "title": "Synthetic example - Café by the river",
+                "authorName": "Example Creator",
+                "creationDate": "2026-12-28",
+                "creationMode": "written",
+                "workCategory": "literary"
+              },
+              "aiProvenance": {
+                "isAIAssisted": true,
+                "disclosedAt": "2026-12-30T17:02:00.000Z",
+                "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+              },
+              "license": "CC Attribution NonCommercial (CC BY-NC)"
+            }
+          },
+          "publicPermanence": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+            "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+            "acceptedAt": "2026-12-30T17:01:00.000Z"
+          }
+        },
+        "signatures": {
+          "classical": {
+            "algorithm": "ES256",
+            "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6IlNZTlRIRVRJQyIsInR5cCI6IkpXUyIsInVjZUNsYWltUGFydGljdWxhcnMiOiJjbGFpbS1wYXJ0aWN1bGFycy12MSJ9.SG-2xZictZWVQqR6uqvO99-IchCdvZECUj3yAthV0OI.UNSIGNED",
+            "publicKeyRef": "SYNTHETIC"
+          },
+          "postQuantum": {
+            "algorithm": "ML-DSA-65",
+            "signature": "UNSIGNED",
+            "publicKeyRef": "SYNTHETIC",
+            "libraryVersion": "@noble/post-quantum@0.4.1"
+          }
+        },
+        "metadata": {
+          "createdWith": "Evidence Manifest System v2.0",
+          "cryptoLibraries": {
+            "classical": "jose@5.10.0",
+            "postQuantum": "@noble/post-quantum@0.4.1"
+          }
+        }
+      },
+      "expected": {
+        "profile": "claim-particulars-v1",
+        "serializer": "standard-ecmascript-v1",
+        "preimage": {
+          "schema": "uce.evidence.manifest",
+          "schemaVersion": "2.0.0",
+          "files": [
+            {
+              "bytes": 48,
+              "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+            }
+          ],
+          "hashes": {
+            "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "algorithm": "sha256",
+            "canonicalization": "RFC8785"
+          },
+          "identity": {
+            "assurance": {
+              "level": "IAL1",
+              "methods": ["authenticated_account"],
+              "verifiedAt": "2026-12-30T17:02:00.000Z"
+            }
+          },
+          "anchors": {
+            "arweave": {
+              "txId": ""
+            }
+          },
+          "audit": [],
+          "attestations": {
+            "claimantAdoption": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+              "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+              "acceptedAt": "2026-12-30T17:01:00.000Z",
+              "claimParticulars": {
+                "version": 1,
+                "copyright": {
+                  "title": "Synthetic example - Café by the river",
+                  "authorName": "Example Creator",
+                  "creationDate": "2026-12-28",
+                  "creationMode": "written",
+                  "workCategory": "literary",
+                  "rightsDeclaration": "cc_by_nc",
+                  "ownershipBasis": "authorized_representative",
+                  "authorityDetails": "Synthetic submission for Example Creator.",
+                  "preexistingMaterial": "A fictional place name.",
+                  "newMaterial": "The descriptive text.",
+                  "isAIAssisted": true,
+                  "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+                  "isWorkMadeForHire": false
+                },
+                "work": {
+                  "title": "Synthetic example - Café by the river",
+                  "authorName": "Example Creator",
+                  "creationDate": "2026-12-28",
+                  "creationMode": "written",
+                  "workCategory": "literary"
+                },
+                "aiProvenance": {
+                  "isAIAssisted": true,
+                  "disclosedAt": "2026-12-30T17:02:00.000Z",
+                  "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+                },
+                "license": "CC Attribution NonCommercial (CC BY-NC)"
+              }
+            },
+            "publicPermanence": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+              "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+              "acceptedAt": "2026-12-30T17:01:00.000Z"
+            }
+          },
+          "signatures": {
+            "platformSignature": "",
+            "platformPublicKeyRef": "dev-platform-key"
+          }
+        },
+        "canonical": "{\"anchors\":{\"arweave\":{\"txId\":\"\"}},\"attestations\":{\"claimantAdoption\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"claimParticulars\":{\"aiProvenance\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"disclosedAt\":\"2026-12-30T17:02:00.000Z\",\"isAIAssisted\":true},\"copyright\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"authorName\":\"Example Creator\",\"authorityDetails\":\"Synthetic submission for Example Creator.\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"isAIAssisted\":true,\"isWorkMadeForHire\":false,\"newMaterial\":\"The descriptive text.\",\"ownershipBasis\":\"authorized_representative\",\"preexistingMaterial\":\"A fictional place name.\",\"rightsDeclaration\":\"cc_by_nc\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"},\"license\":\"CC Attribution NonCommercial (CC BY-NC)\",\"version\":1,\"work\":{\"authorName\":\"Example Creator\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"}},\"text\":\"I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.\",\"textHash\":\"ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196\",\"version\":\"1.3.1\"},\"publicPermanence\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"text\":\"I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.\",\"textHash\":\"b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746\",\"version\":\"1.3.1\"}},\"audit\":[],\"files\":[{\"bytes\":48,\"sha256\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"}],\"hashes\":{\"algorithm\":\"sha256\",\"canonicalization\":\"RFC8785\",\"merkleRoot\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"},\"identity\":{\"assurance\":{\"level\":\"IAL1\",\"methods\":[\"authenticated_account\"],\"verifiedAt\":\"2026-12-30T17:02:00.000Z\"}},\"schema\":\"uce.evidence.manifest\",\"schemaVersion\":\"2.0.0\",\"signatures\":{\"platformPublicKeyRef\":\"dev-platform-key\",\"platformSignature\":\"\"}}",
+        "canonicalUtf8Hex": "7b22616e63686f7273223a7b2261727765617665223a7b2274784964223a22227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c22636c61696d506172746963756c617273223a7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c2276657273696f6e223a312c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d2c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c226175646974223a5b5d2c2266696c6573223a5b7b226279746573223a34382c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22322e302e30222c227369676e617475726573223a7b22706c6174666f726d5075626c69634b6579526566223a226465762d706c6174666f726d2d6b6579222c22706c6174666f726d5369676e6174757265223a22227d7d",
+        "sha256": "486fb6c5989cb5959542a47abaabcef7df8872109dbd9102523df202d855d0e2"
+      }
+    },
+    {
+      "id": "1.1.0-extended-v1",
+      "kind": "synthetic-unsigned-hash-only",
+      "manifest": {
+        "schema": "uce.evidence.manifest",
+        "schemaVersion": "1.1.0",
+        "manifestVersion": 1,
+        "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+        "generatedBy": {
+          "application": "CbyUCE Evidence Manifest System",
+          "applicationId": "CBYUCE",
+          "version": "1.0.0",
+          "generatedAt": "2026-12-30T17:02:00.000Z"
+        },
+        "work": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary"
+        },
+        "recordDetails": {
+          "format": "extended-v1",
+          "copyright": {
+            "title": "Synthetic example - Café by the river",
+            "authorName": "Example Creator",
+            "creationDate": "2026-12-28",
+            "creationMode": "written",
+            "workCategory": "literary",
+            "rightsDeclaration": "cc_by_nc",
+            "ownershipBasis": "authorized_representative",
+            "authorityDetails": "Synthetic submission for Example Creator.",
+            "preexistingMaterial": "A fictional place name.",
+            "newMaterial": "The descriptive text.",
+            "isAIAssisted": true,
+            "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+            "extendedRecordDetails": "Synthetic edition for comparison.",
+            "isWorkMadeForHire": false
+          },
+          "license": "CC Attribution NonCommercial (CC BY-NC)"
+        },
+        "files": [
+          {
+            "bytes": 48,
+            "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "filename": "synthetic-example.txt",
+            "mimeType": "text/plain",
+            "extension": ".txt",
+            "fileCategory": "DOCUMENT",
+            "extensionMatchesMimeType": true,
+            "formatValidated": true
+          }
+        ],
+        "hashes": {
+          "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "manifestHash": "ad461708ac1bc4060b26c326c61ccac84b809234cefed3aac481e428f6f9010c",
+          "algorithm": "sha256",
+          "canonicalization": "RFC8785"
+        },
+        "identity": {
+          "assurance": {
+            "level": "IAL1",
+            "methods": ["authenticated_account"],
+            "verifiedAt": "2026-12-30T17:02:00.000Z"
+          }
+        },
+        "aiProvenance": {
+          "isAIAssisted": true,
+          "disclosedAt": "2026-12-30T17:02:00.000Z",
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+        },
+        "policy": {
+          "aiOptOut": true,
+          "doNotTrain": true,
+          "policyVersion": "1.0.0",
+          "effectiveAt": "2026-12-30T17:01:00.000Z",
+          "license": "CC Attribution NonCommercial (CC BY-NC)",
+          "robotsMeta": "noai, noimageai",
+          "rights": "TDM-RESERVED"
+        },
+        "anchors": {
+          "arweave": {
+            "txId": ""
+          },
+          "fileStorage": {
+            "provider": "arweave",
+            "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+          }
+        },
+        "audit": [
+          {
+            "event": "upload",
+            "at": "2026-12-30T17:00:00.000Z",
+            "by": "creator"
+          },
+          {
+            "event": "file.stored",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system",
+            "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "provider": "arweave"
+          },
+          {
+            "event": "manifest.generated",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system"
+          }
+        ],
+        "attestations": {
+          "claimantAdoption": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+            "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+            "acceptedAt": "2026-12-30T17:01:00.000Z"
+          },
+          "publicPermanence": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+            "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+            "acceptedAt": "2026-12-30T17:01:00.000Z"
+          }
+        },
+        "signatures": {
+          "platformSignature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IlNZTlRIRVRJQyIsInR5cCI6IkpXUyIsInVjZVJlY29yZEZvcm1hdCI6ImV4dGVuZGVkLXYxIiwiY3JpdCI6WyJ1Y2VSZWNvcmRGb3JtYXQiXX0.rUYXCKwbxAYLJsMmxhzKyEuAkjTO_tOqxIHkKPb5AQw.UNSIGNED",
+          "platformPublicKeyRef": "SYNTHETIC",
+          "platformKeyKid": "SYNTHETIC"
+        }
+      },
+      "expected": {
+        "profile": "extended-v1",
+        "serializer": "extended-lexical-v1",
+        "preimage": {
+          "schema": "uce.evidence.manifest",
+          "schemaVersion": "1.1.0",
+          "manifestVersion": 1,
+          "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+          "generatedBy": {
+            "application": "CbyUCE Evidence Manifest System",
+            "applicationId": "CBYUCE",
+            "version": "1.0.0",
+            "generatedAt": "2026-12-30T17:02:00.000Z"
+          },
+          "files": [
+            {
+              "bytes": 48,
+              "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+              "filename": "synthetic-example.txt",
+              "mimeType": "text/plain",
+              "extension": ".txt",
+              "fileCategory": "DOCUMENT",
+              "extensionMatchesMimeType": true,
+              "formatValidated": true
+            }
+          ],
+          "hashes": {
+            "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "algorithm": "sha256",
+            "canonicalization": "RFC8785"
+          },
+          "identity": {
+            "assurance": {
+              "level": "IAL1",
+              "methods": ["authenticated_account"],
+              "verifiedAt": "2026-12-30T17:02:00.000Z"
+            }
+          },
+          "attestations": {
+            "claimantAdoption": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+              "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+              "acceptedAt": "2026-12-30T17:01:00.000Z"
+            },
+            "publicPermanence": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+              "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+              "acceptedAt": "2026-12-30T17:01:00.000Z"
+            }
+          },
+          "work": {
+            "title": "Synthetic example - Café by the river",
+            "authorName": "Example Creator",
+            "creationDate": "2026-12-28",
+            "creationMode": "written",
+            "workCategory": "literary"
+          },
+          "policy": {
+            "aiOptOut": true,
+            "doNotTrain": true,
+            "policyVersion": "1.0.0",
+            "effectiveAt": "2026-12-30T17:01:00.000Z",
+            "license": "CC Attribution NonCommercial (CC BY-NC)",
+            "robotsMeta": "noai, noimageai",
+            "rights": "TDM-RESERVED"
+          },
+          "aiProvenance": {
+            "isAIAssisted": true,
+            "disclosedAt": "2026-12-30T17:02:00.000Z",
+            "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+          },
+          "recordDetails": {
+            "format": "extended-v1",
+            "copyright": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary",
+              "rightsDeclaration": "cc_by_nc",
+              "ownershipBasis": "authorized_representative",
+              "authorityDetails": "Synthetic submission for Example Creator.",
+              "preexistingMaterial": "A fictional place name.",
+              "newMaterial": "The descriptive text.",
+              "isAIAssisted": true,
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+              "extendedRecordDetails": "Synthetic edition for comparison.",
+              "isWorkMadeForHire": false
+            },
+            "license": "CC Attribution NonCommercial (CC BY-NC)"
+          },
+          "anchors": {
+            "fileStorage": {
+              "provider": "arweave",
+              "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+              "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+            }
+          }
+        },
+        "canonical": "{\"aiProvenance\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"disclosedAt\":\"2026-12-30T17:02:00.000Z\",\"isAIAssisted\":true},\"anchors\":{\"fileStorage\":{\"contentHash\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\",\"provider\":\"arweave\",\"txId\":\"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\"}},\"attestations\":{\"claimantAdoption\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"text\":\"I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.\",\"textHash\":\"ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196\",\"version\":\"1.3.1\"},\"publicPermanence\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"text\":\"I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.\",\"textHash\":\"b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746\",\"version\":\"1.3.1\"}},\"files\":[{\"bytes\":48,\"extension\":\".txt\",\"extensionMatchesMimeType\":true,\"fileCategory\":\"DOCUMENT\",\"filename\":\"synthetic-example.txt\",\"formatValidated\":true,\"mimeType\":\"text/plain\",\"sha256\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"}],\"generatedBy\":{\"application\":\"CbyUCE Evidence Manifest System\",\"applicationId\":\"CBYUCE\",\"generatedAt\":\"2026-12-30T17:02:00.000Z\",\"version\":\"1.0.0\"},\"hashes\":{\"algorithm\":\"sha256\",\"canonicalization\":\"RFC8785\",\"merkleRoot\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"},\"identity\":{\"assurance\":{\"level\":\"IAL1\",\"methods\":[\"authenticated_account\"],\"verifiedAt\":\"2026-12-30T17:02:00.000Z\"}},\"manifestVersion\":1,\"policy\":{\"aiOptOut\":true,\"doNotTrain\":true,\"effectiveAt\":\"2026-12-30T17:01:00.000Z\",\"license\":\"CC Attribution NonCommercial (CC BY-NC)\",\"policyVersion\":\"1.0.0\",\"rights\":\"TDM-RESERVED\",\"robotsMeta\":\"noai, noimageai\"},\"recordDetails\":{\"copyright\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"authorName\":\"Example Creator\",\"authorityDetails\":\"Synthetic submission for Example Creator.\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"extendedRecordDetails\":\"Synthetic edition for comparison.\",\"isAIAssisted\":true,\"isWorkMadeForHire\":false,\"newMaterial\":\"The descriptive text.\",\"ownershipBasis\":\"authorized_representative\",\"preexistingMaterial\":\"A fictional place name.\",\"rightsDeclaration\":\"cc_by_nc\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"},\"format\":\"extended-v1\",\"license\":\"CC Attribution NonCommercial (CC BY-NC)\"},\"registrationTimestamp\":\"2026-12-30T17:00:00.000Z\",\"schema\":\"uce.evidence.manifest\",\"schemaVersion\":\"1.1.0\",\"work\":{\"authorName\":\"Example Creator\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"}}",
+        "canonicalUtf8Hex": "7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22616e63686f7273223a7b2266696c6553746f72616765223a7b22636f6e74656e7448617368223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031222c2270726f7669646572223a2261727765617665222c2274784964223a2258585858585858585858585858585858585858585858585858585858585858585858585858585858585858227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c2266696c6573223a5b7b226279746573223a34382c22657874656e73696f6e223a222e747874222c22657874656e73696f6e4d6174636865734d696d6554797065223a747275652c2266696c6543617465676f7279223a22444f43554d454e54222c2266696c656e616d65223a2273796e7468657469632d6578616d706c652e747874222c22666f726d617456616c696461746564223a747275652c226d696d6554797065223a22746578742f706c61696e222c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c2267656e6572617465644279223a7b226170706c69636174696f6e223a224362795543452045766964656e6365204d616e69666573742053797374656d222c226170706c69636174696f6e4964223a22434259554345222c2267656e6572617465644174223a22323032362d31322d33305431373a30323a30302e3030305a222c2276657273696f6e223a22312e302e30227d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c226d616e696665737456657273696f6e223a312c22706f6c696379223a7b2261694f70744f7574223a747275652c22646f4e6f74547261696e223a747275652c226566666563746976654174223a22323032362d31322d33305431373a30313a30302e3030305a222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c22706f6c69637956657273696f6e223a22312e302e30222c22726967687473223a2254444d2d5245534552564544222c22726f626f74734d657461223a226e6f61692c206e6f696d6167656169227d2c227265636f726444657461696c73223a7b22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22657874656e6465645265636f726444657461696c73223a2253796e7468657469632065646974696f6e20666f7220636f6d70617269736f6e2e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c22666f726d6174223a22657874656e6465642d7631222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329227d2c22726567697374726174696f6e54696d657374616d70223a22323032362d31322d33305431373a30303a30302e3030305a222c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22312e312e30222c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d",
+        "sha256": "ad461708ac1bc4060b26c326c61ccac84b809234cefed3aac481e428f6f9010c"
+      }
+    },
+    {
+      "id": "2.1.0-extended-v1",
+      "kind": "synthetic-unsigned-hash-only",
+      "manifest": {
+        "schema": "uce.evidence.manifest",
+        "schemaVersion": "2.1.0",
+        "manifestVersion": 1,
+        "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+        "generatedBy": {
+          "application": "CbyUCE Evidence Manifest System",
+          "applicationId": "CBYUCE",
+          "version": "1.0.0",
+          "generatedAt": "2026-12-30T17:02:00.000Z"
+        },
+        "work": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary"
+        },
+        "recordDetails": {
+          "format": "extended-v1",
+          "copyright": {
+            "title": "Synthetic example - Café by the river",
+            "authorName": "Example Creator",
+            "creationDate": "2026-12-28",
+            "creationMode": "written",
+            "workCategory": "literary",
+            "rightsDeclaration": "cc_by_nc",
+            "ownershipBasis": "authorized_representative",
+            "authorityDetails": "Synthetic submission for Example Creator.",
+            "preexistingMaterial": "A fictional place name.",
+            "newMaterial": "The descriptive text.",
+            "isAIAssisted": true,
+            "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+            "extendedRecordDetails": "Synthetic edition for comparison.",
+            "isWorkMadeForHire": false,
+            "fingerprintLink": {
+              "recordId": "fp_00000000000000000000000000000000",
+              "receivedAt": "2026-12-29T08:30:00.000Z",
+              "version": "revised",
+              "changes": "Revised the opening line in this synthetic example."
+            }
+          },
+          "license": "CC Attribution NonCommercial (CC BY-NC)"
+        },
+        "files": [
+          {
+            "bytes": 48,
+            "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "filename": "synthetic-example.txt",
+            "mimeType": "text/plain",
+            "extension": ".txt",
+            "fileCategory": "DOCUMENT",
+            "extensionMatchesMimeType": true,
+            "formatValidated": true
+          }
+        ],
+        "hashes": {
+          "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "manifestHash": "7ad233b5db50b0ad8455cac69989e7d18610fee806f832105822b49a4799d61e",
+          "algorithm": "sha256",
+          "canonicalization": "RFC8785"
+        },
+        "identity": {
+          "assurance": {
+            "level": "IAL1",
+            "methods": ["authenticated_account"],
+            "verifiedAt": "2026-12-30T17:02:00.000Z"
+          }
+        },
+        "aiProvenance": {
+          "isAIAssisted": true,
+          "disclosedAt": "2026-12-30T17:02:00.000Z",
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+        },
+        "policy": {
+          "aiOptOut": true,
+          "doNotTrain": true,
+          "policyVersion": "1.0.0",
+          "effectiveAt": "2026-12-30T17:01:00.000Z",
+          "license": "CC Attribution NonCommercial (CC BY-NC)",
+          "robotsMeta": "noai, noimageai",
+          "rights": "TDM-RESERVED"
+        },
+        "anchors": {
+          "arweave": {
+            "txId": ""
+          },
+          "fileStorage": {
+            "provider": "arweave",
+            "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+          }
+        },
+        "audit": [
+          {
+            "event": "upload",
+            "at": "2026-12-30T17:00:00.000Z",
+            "by": "creator"
+          },
+          {
+            "event": "file.stored",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system",
+            "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "provider": "arweave"
+          },
+          {
+            "event": "manifest.generated",
+            "at": "2026-12-30T17:02:00.000Z",
+            "by": "system"
+          }
+        ],
+        "attestations": {
+          "claimantAdoption": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+            "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+            "acceptedAt": "2026-12-30T17:01:00.000Z"
+          },
+          "publicPermanence": {
+            "accepted": true,
+            "version": "1.3.1",
+            "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+            "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+            "acceptedAt": "2026-12-30T17:01:00.000Z"
+          }
+        },
+        "signatures": {
+          "classical": {
+            "algorithm": "ES256",
+            "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6IlNZTlRIRVRJQyIsInR5cCI6IkpXUyIsInVjZVJlY29yZEZvcm1hdCI6ImV4dGVuZGVkLXYxIiwiY3JpdCI6WyJ1Y2VSZWNvcmRGb3JtYXQiXX0.etIztdtQsK2EVcrGmYnn0YYQ_ugG-DIQWCK0mkeZ1h4.UNSIGNED",
+            "publicKeyRef": "SYNTHETIC"
+          },
+          "postQuantum": {
+            "algorithm": "ML-DSA-65",
+            "signature": "UNSIGNED",
+            "publicKeyRef": "SYNTHETIC",
+            "libraryVersion": "@noble/post-quantum@0.4.1"
+          }
+        },
+        "metadata": {
+          "createdWith": "Evidence Manifest System v2.0",
+          "cryptoLibraries": {
+            "classical": "jose@5.10.0",
+            "postQuantum": "@noble/post-quantum@0.4.1"
+          }
+        }
+      },
+      "expected": {
+        "profile": "extended-v1",
+        "serializer": "extended-lexical-v1",
+        "preimage": {
+          "schema": "uce.evidence.manifest",
+          "schemaVersion": "2.1.0",
+          "manifestVersion": 1,
+          "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+          "generatedBy": {
+            "application": "CbyUCE Evidence Manifest System",
+            "applicationId": "CBYUCE",
+            "version": "1.0.0",
+            "generatedAt": "2026-12-30T17:02:00.000Z"
+          },
+          "metadata": {
+            "createdWith": "Evidence Manifest System v2.0",
+            "cryptoLibraries": {
+              "classical": "jose@5.10.0",
+              "postQuantum": "@noble/post-quantum@0.4.1"
+            }
+          },
+          "files": [
+            {
+              "bytes": 48,
+              "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+              "filename": "synthetic-example.txt",
+              "mimeType": "text/plain",
+              "extension": ".txt",
+              "fileCategory": "DOCUMENT",
+              "extensionMatchesMimeType": true,
+              "formatValidated": true
+            }
+          ],
+          "hashes": {
+            "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+            "algorithm": "sha256",
+            "canonicalization": "RFC8785"
+          },
+          "identity": {
+            "assurance": {
+              "level": "IAL1",
+              "methods": ["authenticated_account"],
+              "verifiedAt": "2026-12-30T17:02:00.000Z"
+            }
+          },
+          "attestations": {
+            "claimantAdoption": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+              "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+              "acceptedAt": "2026-12-30T17:01:00.000Z"
+            },
+            "publicPermanence": {
+              "accepted": true,
+              "version": "1.3.1",
+              "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+              "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+              "acceptedAt": "2026-12-30T17:01:00.000Z"
+            }
+          },
+          "work": {
+            "title": "Synthetic example - Café by the river",
+            "authorName": "Example Creator",
+            "creationDate": "2026-12-28",
+            "creationMode": "written",
+            "workCategory": "literary"
+          },
+          "policy": {
+            "aiOptOut": true,
+            "doNotTrain": true,
+            "policyVersion": "1.0.0",
+            "effectiveAt": "2026-12-30T17:01:00.000Z",
+            "license": "CC Attribution NonCommercial (CC BY-NC)",
+            "robotsMeta": "noai, noimageai",
+            "rights": "TDM-RESERVED"
+          },
+          "aiProvenance": {
+            "isAIAssisted": true,
+            "disclosedAt": "2026-12-30T17:02:00.000Z",
+            "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+          },
+          "recordDetails": {
+            "format": "extended-v1",
+            "copyright": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary",
+              "rightsDeclaration": "cc_by_nc",
+              "ownershipBasis": "authorized_representative",
+              "authorityDetails": "Synthetic submission for Example Creator.",
+              "preexistingMaterial": "A fictional place name.",
+              "newMaterial": "The descriptive text.",
+              "isAIAssisted": true,
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+              "extendedRecordDetails": "Synthetic edition for comparison.",
+              "isWorkMadeForHire": false,
+              "fingerprintLink": {
+                "recordId": "fp_00000000000000000000000000000000",
+                "receivedAt": "2026-12-29T08:30:00.000Z",
+                "version": "revised",
+                "changes": "Revised the opening line in this synthetic example."
+              }
+            },
+            "license": "CC Attribution NonCommercial (CC BY-NC)"
+          },
+          "anchors": {
+            "fileStorage": {
+              "provider": "arweave",
+              "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+              "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+            }
+          }
+        },
+        "canonical": "{\"aiProvenance\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"disclosedAt\":\"2026-12-30T17:02:00.000Z\",\"isAIAssisted\":true},\"anchors\":{\"fileStorage\":{\"contentHash\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\",\"provider\":\"arweave\",\"txId\":\"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\"}},\"attestations\":{\"claimantAdoption\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"text\":\"I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.\",\"textHash\":\"ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196\",\"version\":\"1.3.1\"},\"publicPermanence\":{\"accepted\":true,\"acceptedAt\":\"2026-12-30T17:01:00.000Z\",\"text\":\"I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.\",\"textHash\":\"b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746\",\"version\":\"1.3.1\"}},\"files\":[{\"bytes\":48,\"extension\":\".txt\",\"extensionMatchesMimeType\":true,\"fileCategory\":\"DOCUMENT\",\"filename\":\"synthetic-example.txt\",\"formatValidated\":true,\"mimeType\":\"text/plain\",\"sha256\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"}],\"generatedBy\":{\"application\":\"CbyUCE Evidence Manifest System\",\"applicationId\":\"CBYUCE\",\"generatedAt\":\"2026-12-30T17:02:00.000Z\",\"version\":\"1.0.0\"},\"hashes\":{\"algorithm\":\"sha256\",\"canonicalization\":\"RFC8785\",\"merkleRoot\":\"ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201\"},\"identity\":{\"assurance\":{\"level\":\"IAL1\",\"methods\":[\"authenticated_account\"],\"verifiedAt\":\"2026-12-30T17:02:00.000Z\"}},\"manifestVersion\":1,\"metadata\":{\"createdWith\":\"Evidence Manifest System v2.0\",\"cryptoLibraries\":{\"classical\":\"jose@5.10.0\",\"postQuantum\":\"@noble/post-quantum@0.4.1\"}},\"policy\":{\"aiOptOut\":true,\"doNotTrain\":true,\"effectiveAt\":\"2026-12-30T17:01:00.000Z\",\"license\":\"CC Attribution NonCommercial (CC BY-NC)\",\"policyVersion\":\"1.0.0\",\"rights\":\"TDM-RESERVED\",\"robotsMeta\":\"noai, noimageai\"},\"recordDetails\":{\"copyright\":{\"aiCreativeProcess\":\"The fictional author reviewed AI spelling suggestions.\",\"authorName\":\"Example Creator\",\"authorityDetails\":\"Synthetic submission for Example Creator.\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"extendedRecordDetails\":\"Synthetic edition for comparison.\",\"fingerprintLink\":{\"changes\":\"Revised the opening line in this synthetic example.\",\"receivedAt\":\"2026-12-29T08:30:00.000Z\",\"recordId\":\"fp_00000000000000000000000000000000\",\"version\":\"revised\"},\"isAIAssisted\":true,\"isWorkMadeForHire\":false,\"newMaterial\":\"The descriptive text.\",\"ownershipBasis\":\"authorized_representative\",\"preexistingMaterial\":\"A fictional place name.\",\"rightsDeclaration\":\"cc_by_nc\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"},\"format\":\"extended-v1\",\"license\":\"CC Attribution NonCommercial (CC BY-NC)\"},\"registrationTimestamp\":\"2026-12-30T17:00:00.000Z\",\"schema\":\"uce.evidence.manifest\",\"schemaVersion\":\"2.1.0\",\"work\":{\"authorName\":\"Example Creator\",\"creationDate\":\"2026-12-28\",\"creationMode\":\"written\",\"title\":\"Synthetic example - Café by the river\",\"workCategory\":\"literary\"}}",
+        "canonicalUtf8Hex": "7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22616e63686f7273223a7b2266696c6553746f72616765223a7b22636f6e74656e7448617368223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031222c2270726f7669646572223a2261727765617665222c2274784964223a2258585858585858585858585858585858585858585858585858585858585858585858585858585858585858227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c2266696c6573223a5b7b226279746573223a34382c22657874656e73696f6e223a222e747874222c22657874656e73696f6e4d6174636865734d696d6554797065223a747275652c2266696c6543617465676f7279223a22444f43554d454e54222c2266696c656e616d65223a2273796e7468657469632d6578616d706c652e747874222c22666f726d617456616c696461746564223a747275652c226d696d6554797065223a22746578742f706c61696e222c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c2267656e6572617465644279223a7b226170706c69636174696f6e223a224362795543452045766964656e6365204d616e69666573742053797374656d222c226170706c69636174696f6e4964223a22434259554345222c2267656e6572617465644174223a22323032362d31322d33305431373a30323a30302e3030305a222c2276657273696f6e223a22312e302e30227d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c226d616e696665737456657273696f6e223a312c226d65746164617461223a7b226372656174656457697468223a2245766964656e6365204d616e69666573742053797374656d2076322e30222c2263727970746f4c6962726172696573223a7b22636c6173736963616c223a226a6f736540352e31302e30222c22706f73745175616e74756d223a22406e6f626c652f706f73742d7175616e74756d40302e342e31227d7d2c22706f6c696379223a7b2261694f70744f7574223a747275652c22646f4e6f74547261696e223a747275652c226566666563746976654174223a22323032362d31322d33305431373a30313a30302e3030305a222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c22706f6c69637956657273696f6e223a22312e302e30222c22726967687473223a2254444d2d5245534552564544222c22726f626f74734d657461223a226e6f61692c206e6f696d6167656169227d2c227265636f726444657461696c73223a7b22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22657874656e6465645265636f726444657461696c73223a2253796e7468657469632065646974696f6e20666f7220636f6d70617269736f6e2e222c2266696e6765727072696e744c696e6b223a7b226368616e676573223a225265766973656420746865206f70656e696e67206c696e6520696e20746869732073796e746865746963206578616d706c652e222c2272656365697665644174223a22323032362d31322d32395430383a33303a30302e3030305a222c227265636f72644964223a2266705f3030303030303030303030303030303030303030303030303030303030303030222c2276657273696f6e223a2272657669736564227d2c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c22666f726d6174223a22657874656e6465642d7631222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329227d2c22726567697374726174696f6e54696d657374616d70223a22323032362d31322d33305431373a30303a30302e3030305a222c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22322e312e30222c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d",
+        "sha256": "7ad233b5db50b0ad8455cac69989e7d18610fee806f832105822b49a4799d61e"
+      }
+    }
+  ]
+}

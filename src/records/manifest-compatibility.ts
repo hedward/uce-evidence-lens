@@ -27,7 +27,7 @@ export const MANIFEST_COMPATIBILITY: Readonly<
     localSignatureVerification: "supported_flat_es256_only",
     independentHashRecomputation: true,
     displayNote:
-      "CbyUCE manifest 1.0.0 supports positive-only Standard recomputation when its public projection reproduces the digest. Coverage is narrow: work/title, rights policy, AI disclosures and file names are excluded. Historical non-matches remain unresolved, not tampering verdicts.",
+      "CbyUCE manifest 1.0.0 supports positive-only Standard recomputation when its public projection reproduces the digest. Legacy coverage excludes displayed work, policy, AI disclosures and filenames. New claimant and AI training snapshots require separate comparison. Historical non-matches remain unresolved.",
   }),
   "1.1.0": Object.freeze({
     readable: true,

@@ -1,3 +1,4 @@
+import { CLAIM_PROFILE, TRAINING_PROFILE } from "./current-claims";
 import { ml_dsa65 } from "@noble/post-quantum/ml-dsa.js";
 import type { EvidenceCheck, UceRecord } from "../types/record";
 import { retainBoundedPublicManifest } from "../records/manifest-compatibility";
@@ -22,7 +23,7 @@ import {
 // publisher-issued positive fixture. Only a reviewed release changes this list.
 export const QUALIFIED_HYBRID_VERSIONS: readonly string[] = Object.freeze([]);
 export const HYBRID_QUALIFICATION_LIMIT =
-  "Hybrid ES256 + ML-DSA-65 verification is implemented and tested locally, but this format is not release-qualified until a real publisher-issued public record passes paired verification. No hybrid verification pass is claimed.";
+  "Not independently checked. Hybrid ES256 + ML-DSA-65 verification is implemented and tested locally, but this format is not release-qualified until a real publisher-issued public record passes paired verification. No hybrid verification pass is claimed.";
 
 function object(value: unknown): Record<string, unknown> {
   if (!isPlainObject(value))
@@ -46,16 +47,88 @@ export function decodeHybridBase64(value: unknown, bytes: number): Uint8Array {
   return Uint8Array.from(binary, (character) => character.charCodeAt(0));
 }
 
+// Rotation retains approved older keys. An identifier and a fingerprint must
+// each describe exactly one entry, regardless of which signature validates.
+function uniqueRegistry<T extends TrustedPlatformKey | TrustedQuantumKey>(
+  registry: readonly T[] | null,
+  fingerprint: (key: T) => string,
+): registry is readonly T[] {
+  if (!Array.isArray(registry) || !registry.length || registry.length > 64)
+    return false;
+  const ids = new Set<string>();
+  const pins = new Set<string>();
+  for (const key of registry) {
+    if (
+      !key ||
+      typeof key.kid !== "string" ||
+      !key.kid.trim() ||
+      !["active", "revoked"].includes(key.status)
+    )
+      return false;
+    const pin = fingerprint(key);
+    if (!pin || ids.has(key.kid) || pins.has(pin)) return false;
+    ids.add(key.kid);
+    pins.add(pin);
+  }
+  return true;
+}
+
+async function classicalKey(
+  registry: readonly TrustedPlatformKey[] | null,
+  kid: unknown,
+): Promise<TrustedPlatformKey | undefined> {
+  if (!uniqueRegistry(registry, (key) => key.jwkThumbprint)) return;
+  let matched: TrustedPlatformKey | undefined;
+  try {
+    for (const key of registry) {
+      // RFC 7638 uses exactly these four public members in this order.
+      const { crv, kty, x, y } = key.jwk;
+      if (
+        crv !== "P-256" ||
+        kty !== "EC" ||
+        !x ||
+        !y ||
+        (key.jwk.kid !== undefined && key.jwk.kid !== key.kid)
+      )
+        return;
+      const input = JSON.stringify({ crv, kty, x, y });
+      const digest = await crypto.subtle.digest(
+        "SHA-256",
+        new TextEncoder().encode(input),
+      );
+      const pin = btoa(String.fromCharCode(...new Uint8Array(digest)))
+        .replaceAll("+", "-")
+        .replaceAll("/", "_")
+        .replace(/=+$/, "");
+      if (pin !== key.jwkThumbprint) return;
+      // Kidless Standard issuance requires exactly one reviewed key.
+      if (
+        kid === undefined ||
+        kid === key.kid ||
+        kid === `urn:ietf:params:oauth:jwk-thumbprint:sha-256:${pin}`
+      ) {
+        if (matched) return;
+        matched = key;
+      }
+    }
+    return matched;
+  } catch {
+    return undefined;
+  }
+}
+
 /**
  * Local cryptographic engine. UI/agent activation is separately release-gated.
  * Registry arguments are for offline tests, NEVER data from a manifest/tool.
+ * Explicit null represents an unavailable registry and skips the default.
  * Both primitives must verify the same 32-byte recorded digest. Key refs and
  * libraryVersion are unsigned hints; they never select code, fetches or trust.
  */
 export async function verifyHybridManifestSignatures(
   record: UceRecord,
-  classicalRegistry: readonly TrustedPlatformKey[] = TRUSTED_PLATFORM_KEYS,
-  quantumRegistry: readonly TrustedQuantumKey[] = TRUSTED_QUANTUM_KEYS,
+  classicalRegistry:
+    readonly TrustedPlatformKey[] | null = TRUSTED_PLATFORM_KEYS,
+  quantumRegistry: readonly TrustedQuantumKey[] | null = TRUSTED_QUANTUM_KEYS,
 ): Promise<EvidenceCheck> {
   const base = {
     id: "platform_signature",
@@ -103,7 +176,11 @@ export async function verifyHybridManifestSignatures(
       extended
         ? !isExtendedHeader(header) ||
           object(raw.recordDetails).format !== "extended-v1"
-        : Object.hasOwn(raw, "recordDetails") ||
+        : (header.uceTrainingPolicy !== undefined &&
+            header.uceTrainingPolicy !== TRAINING_PROFILE) ||
+          (header.uceClaimParticulars !== undefined &&
+            header.uceClaimParticulars !== CLAIM_PROFILE) ||
+          Object.hasOwn(raw, "recordDetails") ||
           header.crit !== undefined ||
           header.uceRecordFormat !== undefined ||
           header.b64 !== undefined
@@ -121,7 +198,7 @@ export async function verifyHybridManifestSignatures(
       );
     const allowed = extended
       ? ["alg", "typ", "kid", "crit", "uceRecordFormat"]
-      : ["alg", "typ", "kid"];
+      : ["alg", "typ", "kid", "uceClaimParticulars", "uceTrainingPolicy"];
     if (Object.keys(header).some((key) => !allowed.includes(key)))
       throw new Error("Unreviewed protected hybrid header.");
   } catch (error) {
@@ -134,26 +211,15 @@ export async function verifyHybridManifestSignatures(
   }
 
   const components: NonNullable<EvidenceCheck["signatureComponents"]> = [];
-  // Kidless standard issuance is only accepted with exactly one reviewed key.
-  // A manifest's unsigned key hint cannot break a registry ambiguity.
-  const candidates =
-    header.kid === undefined
-      ? classicalRegistry
-      : classicalRegistry.filter(
-          (key) =>
-            key.kid === header.kid ||
-            `urn:ietf:params:oauth:jwk-thumbprint:sha-256:${key.jwkThumbprint}` ===
-              header.kid,
-        );
-  if (classicalRegistry.length > 64 || candidates.length !== 1) {
+  const key = await classicalKey(classicalRegistry, header.kid);
+  if (!key) {
     components.push({
       algorithm: "ES256",
       status: "unsupported",
       explanation:
-        "No unique reviewed classical key matches the protected identifier.",
+        "A unique pinned ES256 key could not be resolved from the reviewed registry.",
     });
   } else {
-    const key = candidates[0]!;
     const result =
       key.status === "revoked"
         ? {
@@ -198,9 +264,9 @@ export async function verifyHybridManifestSignatures(
   if (signature)
     try {
       const digest = hexToBytes(record.manifestHash);
-      if (!quantumRegistry.length || quantumRegistry.length > 64)
+      if (!uniqueRegistry(quantumRegistry, (entry) => entry.sha256))
         throw new Error(
-          "No bounded reviewed ML-DSA-65 key registry is available.",
+          "The reviewed ML-DSA-65 registry is unavailable, invalid or ambiguous.",
         );
       let matched: TrustedQuantumKey | undefined;
       for (const key of quantumRegistry) {
@@ -226,7 +292,7 @@ export async function verifyHybridManifestSignatures(
             ? "The reviewed ML-DSA-65 public key validated the signature over the recorded 32-byte manifest hash."
             : matched
               ? "The matching post-quantum key is revoked."
-              : "No reviewed ML-DSA-65 key validates this signature.",
+              : "No ML-DSA-65 key in this registry validated the signature. A missing historical key and an altered signature can both produce this result.",
         ...(matched
           ? {
               keyId: matched.kid,
@@ -260,6 +326,6 @@ export async function verifyHybridManifestSignatures(
         ? "Both reviewed platform keys independently validated ES256 and ML-DSA-65 signatures over the same recorded manifest hash. The separate hash-recomputation check determines covered-content integrity."
         : status === "mismatch"
           ? "At least one required hybrid signature did not validate. A pass from the other algorithm cannot substitute for it."
-          : "Both required hybrid signatures could not be verified. No hybrid signature pass is claimed.",
+          : "At least one required signature check remains unresolved. No hybrid signature pass is claimed.",
   };
 }

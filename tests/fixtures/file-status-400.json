@@ -1,0 +1,67 @@
+{
+  "note": "Public gateway observations from 2026-12-31 UTC. Block transaction lists reduced to the matching parent. No file payloads.",
+  "cases": [
+    {
+      "version": "1.0.0",
+      "file": "A6QE2KzIM8lIdQwX1ReH4I2ZBRU-wE7vsXWQxfSYb6g",
+      "fileStatus": 400,
+      "index": {
+        "data": {
+          "transaction": {
+            "id": "A6QE2KzIM8lIdQwX1ReH4I2ZBRU-wE7vsXWQxfSYb6g",
+            "bundledIn": {
+              "id": "gqMMDndzRt28vYKRCUxJZySftC0XBzs2i_J0Our70ZM"
+            },
+            "block": {
+              "id": "KBT-Uba8MLD3i0d5ehGJBpqV_QxPWMGslvYIrm3eGFic7VZMV1ztZsGiP2OzsbVI",
+              "height": 1991553,
+              "timestamp": 1788211584
+            }
+          }
+        }
+      },
+      "status": {
+        "block_height": 1991553,
+        "block_indep_hash": "KBT-Uba8MLD3i0d5ehGJBpqV_QxPWMGslvYIrm3eGFic7VZMV1ztZsGiP2OzsbVI",
+        "number_of_confirmations": 82008
+      },
+      "block": {
+        "height": 1991553,
+        "indep_hash": "KBT-Uba8MLD3i0d5ehGJBpqV_QxPWMGslvYIrm3eGFic7VZMV1ztZsGiP2OzsbVI",
+        "timestamp": 1788211584,
+        "txs": ["gqMMDndzRt28vYKRCUxJZySftC0XBzs2i_J0Our70ZM"]
+      }
+    },
+    {
+      "version": "1.1.0",
+      "file": "qPwf5AxunXpjpc9ZMAXUFXVOCdhR5COnfQDZxlP7mec",
+      "fileStatus": 400,
+      "index": {
+        "data": {
+          "transaction": {
+            "id": "qPwf5AxunXpjpc9ZMAXUFXVOCdhR5COnfQDZxlP7mec",
+            "bundledIn": {
+              "id": "3AMd3Dlx_0yWt77XY_MPupiERPQAGaGYM86Vzg_PtGk"
+            },
+            "block": {
+              "id": "t0GVAbBIObttpwyIUIakoe9vHLgdkVnZpK2fhhtaL9arapgsp8byoqAB7a7uiTzu",
+              "height": 2005758,
+              "timestamp": 1790024935
+            }
+          }
+        }
+      },
+      "status": {
+        "block_height": 2005758,
+        "block_indep_hash": "t0GVAbBIObttpwyIUIakoe9vHLgdkVnZpK2fhhtaL9arapgsp8byoqAB7a7uiTzu",
+        "number_of_confirmations": 67803
+      },
+      "block": {
+        "height": 2005758,
+        "indep_hash": "t0GVAbBIObttpwyIUIakoe9vHLgdkVnZpK2fhhtaL9arapgsp8byoqAB7a7uiTzu",
+        "timestamp": 1790024935,
+        "txs": ["3AMd3Dlx_0yWt77XY_MPupiERPQAGaGYM86Vzg_PtGk"]
+      }
+    }
+  ]
+}
