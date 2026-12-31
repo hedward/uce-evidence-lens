@@ -500,3 +500,22 @@ the publisher's two positive flags as independent results. Retain the
 qualification gate pending an approved public regression fixture and
 production review. No change to trusted origins, keys or hybrid eligibility
 is part of this preview.
+
+## CbyUCE dashboard exports, December 30, 2026
+
+Reviewed the Alpha publisher at `ff876e7b089d33041ed50f7e88e39262ee56d46a`
+and compared its download format with Standard and Extended dashboard
+downloads and the corresponding public verification responses. The
+dashboard wraps the manifest in `technicalDetails` alongside a `summary`.
+Its optional `arweaveTransaction` field contains reconstructed tags and
+links. Removing that field from each download recovered the complete
+public manifest. Both training choices were also exercised in isolation.
+
+Version 1.1.5 recognizes this envelope only in the paste flow. The summary
+hash must match the manifest. Any supplied verification path and transaction
+identifiers must agree. Conflicting envelopes are rejected. No summary URL
+is fetched. The summary supplies no independent record identifier, training
+choice, gateway, chronology or verification result. Verification continues
+to use the original manifest fields. A matching projection for a declaration
+awaiting public qualification still receives no independent pass. Trusted
+origins, trusted keys and verification profiles are unchanged.

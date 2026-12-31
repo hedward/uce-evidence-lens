@@ -1,6 +1,6 @@
 {
   "name": "uce-evidence-lens",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Client-side public Universal Creative Evidence record inspector",
   "license": "MPL-2.0",
   "type": "module",

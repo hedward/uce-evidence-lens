@@ -7,6 +7,8 @@ import {
   isArweaveId,
   isSha256,
   parseUntrustedJson,
+  requiredObject,
+  requiredString,
   safeHttpsUrl,
 } from "../security/untrusted";
 
@@ -290,10 +292,86 @@ export async function loadPublicRecord(
   }
 }
 
+const pastedSource = {
+  source: "Pasted public JSON (not independently retrieved)",
+  loadedFrom: "pasted_json",
+} as const;
+
+function parseDashboardExport(root: Record<string, unknown>): UceRecord {
+  const summary = requiredObject(root.summary, "summary");
+  // The dashboard adds a reconstructed transaction alongside the manifest fields.
+  const { arweaveTransaction, ...manifest } = requiredObject(
+    root.technicalDetails,
+    "technicalDetails",
+  );
+  if (
+    Object.keys(root).length !== 2 ||
+    ["manifest", "verification", "summary", "technicalDetails"].some((key) =>
+      Object.hasOwn(manifest, key),
+    )
+  ) {
+    throw new ValidationError(
+      "Paste one dashboard export with only summary and technicalDetails. The technical details must contain a single manifest.",
+    );
+  }
+  const record = parseUceRecord(manifest, pastedSource);
+
+  // Duplicate references may reveal a mix-up. Never use them as a source,
+  // independent identifier, anchor, gateway, or verification result.
+  const hash = requiredString(
+    summary.cryptographicHash,
+    "summary.cryptographicHash",
+    64,
+  );
+  if (hash.toLowerCase() !== record.manifestHash) {
+    throw new ValidationError(
+      "The dashboard summary hash does not match the manifest hash.",
+    );
+  }
+  if (summary.verificationUrl !== undefined) {
+    const url = URL.parse(
+      requiredString(summary.verificationUrl, "summary.verificationUrl"),
+    );
+    if (
+      !url ||
+      !["https:", "http:"].includes(url.protocol) ||
+      url.username ||
+      url.password ||
+      url.search ||
+      url.hash ||
+      url.pathname.toLowerCase() !== `/verify/${record.manifestHash}`
+    ) {
+      throw new ValidationError(
+        "The dashboard verification URL does not identify this manifest.",
+      );
+    }
+  }
+  if (
+    (summary.blockchainTransaction !== undefined &&
+      summary.blockchainTransaction !== (record.arweaveTxId ?? "Pending")) ||
+    (arweaveTransaction !== undefined &&
+      (!record.arweaveTxId ||
+        requiredObject(arweaveTransaction, "arweaveTransaction").txId !==
+          record.arweaveTxId))
+  ) {
+    throw new ValidationError(
+      "The dashboard transaction does not match the manifest anchor.",
+    );
+  }
+  record.compatibilityNotes?.unshift(
+    "Lens imported the manifest from the dashboard export. The summary and reconstructed Arweave details are unverified and excluded from the checks.",
+  );
+  return record;
+}
+
 export function loadPastedRecord(text: string): UceRecord {
-  const data = parseUntrustedJson(text);
-  return parseUceRecord(data, {
-    source: "Pasted public JSON (not independently retrieved)",
-    loadedFrom: "pasted_json",
-  });
+  const root = requiredObject(parseUntrustedJson(text), "record");
+  if (Object.hasOwn(root, "technicalDetails"))
+    return parseDashboardExport(root);
+  if (Object.hasOwn(root, "manifest") && Object.hasOwn(root, "schema")) {
+    throw new ValidationError(
+      "Paste one manifest or one public response at a time.",
+    );
+  }
+  return parseUceRecord(root, pastedSource);
 }
