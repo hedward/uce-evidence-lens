@@ -1,3 +1,4 @@
+import { CLAIM_PROFILE, TRAINING_PROFILE } from "./current-claims";
 import type {
   EvidenceCheck,
   LocalFileDigest,
@@ -113,7 +114,11 @@ export async function verifyEs256ManifestSignature(
     if (
       profile === "extended-v1"
         ? !isExtendedHeader(header)
-        : header.crit !== undefined ||
+        : (header.uceTrainingPolicy !== undefined &&
+            header.uceTrainingPolicy !== TRAINING_PROFILE) ||
+          (header.uceClaimParticulars !== undefined &&
+            header.uceClaimParticulars !== CLAIM_PROFILE) ||
+          header.crit !== undefined ||
           header.uceRecordFormat !== undefined ||
           header.b64 !== undefined
     ) {

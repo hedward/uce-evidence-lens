@@ -346,3 +346,157 @@ claim of automatic compatibility with new issuance. Recheck publisher drift
 and the actual-origin application before release approval; any new-format or
 expanded cryptographic claim requires its own public vectors and paired review.
 Production deployment remains under the user's manual control.
+
+## December 30, 2026 review for January 11 to 15
+
+Reviewed publisher main `8b285189f5a8083a6fdcc512e619afd1d8f3cb28` and
+integration `b8f9ff4d7dddcd724af52c665a29ab790f8fdf2f` against Lens
+`633ffab7fb6aa7abea158ba1466bdb18469b9064`. The reviewed manifest builders,
+serializers and record limits match between these two publisher revisions.
+Neither revision identifies the deployed server. Preserve the separate legacy
+`81abec26` contract fixtures and the empty hybrid qualification list.
+
+Since that contract, the publisher can include an explicit
+`uceClaimParticulars` header with a Standard claimant snapshot, link an earlier
+fingerprint in Extended details, and include Logic Pro connector source.
+The two approved public examples, Standard `cc94e8d5` and Extended `d16afbaf`,
+both matched the reviewed ES256 signature and digest checks. Both immutable
+manifests matched the public API after accounting for the manifest's own
+transaction ID. Neither exercises the new Standard snapshot. The 4,137-byte
+Extended transport SHA-256 matched the September capture.
+
+Both file status requests returned HTTP 400 on arweave.net. The Turbo index
+identified distinct parents, found in blocks 1991553 and 2005758 respectively.
+The file relationship remains gateway-reported. A direct manifest date cannot
+substitute for the file date.
+
+### Public field comparison
+
+The exported [synthetic corpus](../tests/fixtures/hash-profiles/current-public.json)
+contains four deliberately unsigned public records and expected results.
+The [comparison tests](../tests/contracts/current-publisher.test.ts) parse the
+complete public object and independently compare the projected fields, canonical
+JSON, each UTF-8 byte and SHA-256. No publisher code, keys, private material or
+live submission is required. Run `npm run check` to repeat the comparison.
+Keep the original contract tests and their older source pin intact.
+
+| Version        | Canonical bytes | SHA-256 prefix | Difference found and disposition                                                                                               |
+| -------------- | --------------: | -------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Standard 1.0.0 |           2,268 | `eb10aa0c7871` | Bytes match. Check the display against the snapshot and require the matching marker.                                           |
+| Standard 2.0.0 |           2,268 | `486fb6c5989c` | Same snapshot checks in the laboratory. Hybrid release remains on hold.                                                        |
+| Extended 1.1.0 |           2,989 | `ad461708ac1b` | Bytes match. The existing critical header and license rules apply.                                                             |
+| Extended 2.1.0 |           3,329 | `7ad233b5db50` | Bytes match. The prior detail validator rejected a revised fingerprint declaration. The laboratory now checks its exact shape. |
+
+Standard covers the schema and version, optional source, one file's byte
+count and digest, Merkle root, algorithm and canonicalization labels, identity
+assurance and complete attestations. Anchors, audit and signature slots use
+fixed placeholders. The reviewed snapshot adds copyright details, work,
+AI disclosure and license to the claimant attestation. Changing a display
+copy alone leaves the projected bytes unchanged. Lens compares the complete
+work, AI disclosure and license copies separately and withholds a pass on
+disagreement, an unsupported shape, or a missing or unrecognized marker.
+The top-level AI training flags, filename, file transaction and remaining
+policy fields stay outside this projection. Older records without the snapshot
+keep their historical rules. A missing historical timestamp is never guessed.
+
+Extended directly covers work, complete policy and AI disclosures, files,
+file storage, identity, attestations, schema and manifest versions, registration
+and generator fields, metadata and source when present, hash parameters,
+Merkle root and complete public record details. A fingerprint declaration
+covers a creator's statement about an earlier version. No private match or
+separate record verification follows from that statement. Both formats exclude
+the actual signatures, audit trail, manifest transaction and its own digest.
+
+The current examples test digest agreement only. New declaration profiles
+await genuine public examples before a runtime content pass. Neither hybrid
+version has a runtime signature or digest pass. An unsigned example can
+exercise a known digest projection without validating a signature.
+
+### January 18 to 29 routing review, run December 30, 2026
+
+The local publisher candidate extends `b8f9ff4d7dddcd724af52c665a29ab790f8fdf2f`
+with a signed Standard training policy. The browser candidate extends
+`633ffab7fb6aa7abea158ba1466bdb18469b9064`. These are local changes.
+Preserve the two reviewed public examples and earlier synthetic fixtures above.
+The old Standard example has no training snapshot. The existing Extended
+projection still includes the entire policy and requires the critical marker.
+Only synthetic inputs exercise the new Standard training profile.
+
+The Standard marker `uceTrainingPolicy` must equal `training-policy-v1`.
+The snapshot at `attestations.aiTrainingRestrictions` has exactly three
+fields. Its version is 1. Its boolean `aiOptOut` and `doNotTrain` values must
+agree with each other and with the two displayed policy fields. Either
+marker or snapshot requires both. Validate them separately from the
+claimant's work, AI assistance and license. A false restriction flag cannot
+establish permission. A historical record with neither element retains its
+earlier coverage. The new Standard content check still awaits a genuine
+public example before it can report a runtime pass.
+
+The [routing tests](../tests/contracts/january-routing.test.ts) use eight
+[signed samples](../tests/fixtures/january-routing/records.json) and separately
+pinned [public test keys](../tests/fixtures/january-routing/public-test-keys.json).
+Run `npm run check` to compare the canonical bytes and full SHA-256 digests and
+verify the required signatures over each digest. These prefixes identify the
+samples only.
+
+| Format         | Opt-out on     | Opt-out off    | Required signatures |
+| -------------- | -------------- | -------------- | ------------------- |
+| Standard 1.0.0 | `c69fe4f2dfd8` | `8e95f4c7b778` | ES256               |
+| Extended 1.1.0 | `ad461708ac1b` | `c36b62240030` | ES256               |
+| Standard 2.0.0 | `95ddd22ba1c2` | `c6aa6b79eac9` | ES256 and ML-DSA-65 |
+| Extended 2.1.0 | `7ad233b5db50` | `8afff894a996` | ES256 and ML-DSA-65 |
+
+Extended requires the critical `uceRecordFormat` marker with value
+`extended-v1`. Mixed profiles, missing components and changed covered fields
+cannot pass. The local tests verified eight ES256 and four ML-DSA-65
+signatures. The test pins are outside the application registry. Neither
+hybrid version qualifies for a public pass. Preserve “Not independently
+checked” across the browser, WebMCP and report until the public examples
+and approved keys satisfy the qualification checklist. Recheck both public
+1.x records and the conflicting timestamp control after deployment.
+
+### February 1 to 5 key rotation review, run December 30, 2026
+
+This offline review uses the January publisher candidate based on
+`b8f9ff4d7dddcd724af52c665a29ab790f8fdf2f` and the Lens candidate based on
+`633ffab7fb6aa7abea158ba1466bdb18469b9064`. The captured public Standard
+`cc94e8d5` and Extended `d16afbaf` manifests retain their flat ES256 headers.
+The four January hybrid samples retain the Standard training and claimant
+markers or the Extended critical marker. No projection or wire change is
+required. The local verifier now checks the EC thumbprint and rejects duplicate
+IDs or fingerprints even when only one key validates a signature.
+
+Run `npm run check` with Node 24. The January tests compare canonical bytes
+and SHA-256 with the signed samples. The rotation tests use their separately
+pinned public test keys and a disposable replacement pair for both versions.
+Retained keys stay approved for verification until revoked or removed.
+An unavailable, empty or ambiguous registry leaves its check unresolved.
+An absent protected EC identifier in the registry also leaves that check
+unresolved. ML-DSA-65 has no signed key identifier. If no key in a supplied
+valid registry verifies the signature, the mismatch applies only to that set.
+It cannot distinguish a removed key from an altered signature. Publisher
+flags remain reported assertions. This exercise leaves the hybrid
+qualification list empty and makes no live issuance or deployment claim.
+
+### Alpha candidate review, December 30, 2026
+
+The CbyUCE candidate at `ff876e7b089d33041ed50f7e88e39262ee56d46a`
+descends from the UCE Persona integration at `b8f9ff4`. The Alpha
+preparation changes keep the training choice consistent through retries and
+downloads. They do not introduce another signed format. The Lens preview
+uses the routing changes at `662a46b` on top of `633ffab`.
+
+A public Alpha Extended 1.1.0 response with a revised fingerprint declaration
+was tested by pasting the JSON. The two applications produced identical
+canonical bytes and the recorded digest. The separate ES256 test used the
+existing trusted key. Changing the declaration broke the digest match and
+changing the signature failed the signature check. Neither a private file
+nor its fingerprint kit was used.
+
+The UI, WebMCP and downloaded report still withhold both independent passes
+for this additional declaration. The projected digest is available in the
+report. Pasted JSON supplies no independent record identifier. Do not treat
+the publisher's two positive flags as independent results. Retain the
+qualification gate pending an approved public regression fixture and
+production review. No change to trusted origins, keys or hybrid eligibility
+is part of this preview.

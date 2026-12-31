@@ -115,6 +115,89 @@ describe("public loading", () => {
     );
   });
 
+  describe("Arweave 302 without Location", () => {
+    const tx = "Oagba5o2yoEn-JT1C1RbVr0VVKdcxH797tHk9Xao8kg";
+    const url = `https://arweave.net/${tx}`;
+    const canonical = `https://hgubw242g3ficj7yst2qwvc3k26rkvfhltch57po2hspk5vi6jea.arweave.net/${tx}`;
+    const missingLocation = () =>
+      new Response('{"location":"https://example.org/ignore"}', {
+        status: 302,
+      });
+
+    it("derives the destination from the ID and reuses the original deadline", async () => {
+      const manifest = Response.json(validPublicResponse);
+      Object.defineProperty(manifest, "url", { value: canonical });
+      const fetcher = vi
+        .fn()
+        .mockResolvedValueOnce(missingLocation())
+        .mockResolvedValueOnce(manifest);
+      const record = await loadPublicRecord(url, fetcher);
+      expect(record.arweaveTxId).toBe(tx);
+      expect(fetcher.mock.calls[0]?.[1].signal).toBeInstanceOf(AbortSignal);
+      expect(fetcher).toHaveBeenCalledTimes(2);
+      expect(fetcher).toHaveBeenNthCalledWith(
+        2,
+        new URL(canonical),
+        expect.objectContaining({
+          signal: fetcher.mock.calls[0]?.[1].signal,
+          redirect: "error",
+          credentials: "omit",
+          referrerPolicy: "no-referrer",
+        }),
+      );
+    });
+
+    it("stops after one retry", async () => {
+      const fetcher = vi.fn().mockImplementation(async () => missingLocation());
+      await expect(loadPublicRecord(url, fetcher)).rejects.toThrow(/HTTP 302/);
+      expect(fetcher).toHaveBeenCalledTimes(2);
+    });
+
+    it("does not retry CbyUCE or a redirect with Location", async () => {
+      const fetcher = vi
+        .fn()
+        .mockResolvedValueOnce(missingLocation())
+        .mockResolvedValueOnce(
+          new Response(null, {
+            status: 302,
+            headers: { Location: "https://example.org/ignore" },
+          }),
+        );
+      await expect(loadPublicRecord("a".repeat(64), fetcher)).rejects.toThrow(
+        /HTTP 302/,
+      );
+      await expect(loadPublicRecord(url, fetcher)).rejects.toThrow(/HTTP 302/);
+      expect(fetcher).toHaveBeenCalledTimes(2);
+    });
+
+    it("still rejects a different transaction after a retry", async () => {
+      const response = Response.json(validPublicResponse);
+      Object.defineProperty(response, "url", {
+        value: canonical.replace(tx, "A".repeat(43)),
+      });
+      const fetcher = vi
+        .fn()
+        .mockResolvedValueOnce(missingLocation())
+        .mockResolvedValueOnce(response);
+      await expect(loadPublicRecord(url, fetcher)).rejects.toThrow(
+        /does not match the requested transaction/,
+      );
+    });
+
+    it("applies the response limit to the retry", async () => {
+      const response = new Response(null, {
+        headers: { "content-length": String(MAX_RESPONSE_BYTES + 1) },
+      });
+      const fetcher = vi
+        .fn()
+        .mockResolvedValueOnce(missingLocation())
+        .mockResolvedValueOnce(response);
+      await expect(loadPublicRecord(url, fetcher)).rejects.toThrow(
+        /exceeds the 1 MB safety limit/,
+      );
+    });
+  });
+
   it("rejects an Arweave response redirected to a different transaction", async () => {
     const requestedTxId = "Oagba5o2yoEn-JT1C1RbVr0VVKdcxH797tHk9Xao8kg";
     const response = new Response(JSON.stringify(validPublicResponse));

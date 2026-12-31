@@ -536,7 +536,7 @@ function loader(
     el("p", {
       className: "field-note",
       attrs: { id: "record-source-help" },
-      text: "Use a cbyuce.com record link, its 64-character record hash, or a full https://arweave.net/ transaction URL. UCE means Universal Creation Evidence.",
+      text: "Use a cbyuce.com record link, its 64-character record hash, or a full https://arweave.net/ transaction URL. UCE means Universal Creative Evidence.",
     }),
   );
   form.addEventListener("submit", (event) => {

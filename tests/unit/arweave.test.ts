@@ -1,3 +1,4 @@
+import rejectedFiles from "../fixtures/file-status-400.json";
 import { describe, expect, it, vi } from "vitest";
 import { demoRecord } from "../../src/records/demo";
 import {
@@ -596,4 +597,141 @@ describe("bundled Arweave chronology", () => {
     expect(r.status).toBe("unsupported");
     expect(fetcher).not.toHaveBeenCalled();
   });
+});
+
+describe("bundled file IDs with a rejected direct status request", () => {
+  it.each(rejectedFiles.cases)(
+    "reports the checked parent of the $version file after HTTP 400",
+    async ({ file, fileStatus, index, status, block }) => {
+      const record = {
+        ...sample,
+        publicManifest: {
+          ...sample.publicManifest,
+          anchors: { fileStorage: { provider: "arweave", txId: file } },
+        },
+      };
+      const parent = index.data.transaction.bundledIn.id;
+      const fetcher = vi
+        .fn()
+        .mockResolvedValueOnce(new Response(null, { status: fileStatus }))
+        .mockResolvedValueOnce(jsonResponse(index))
+        .mockResolvedValueOnce(jsonResponse(status))
+        .mockResolvedValueOnce(jsonResponse(block));
+      const result = await verifyFileArweaveChronology(record, fetcher);
+      expect(result).toMatchObject({
+        id: "file_anchor",
+        status: "reported",
+        chronologyProvenance: {
+          relationship: "gateway_index",
+          parentPath: [file, parent],
+          block: {
+            height: block.height,
+            timestamp: new Date(block.timestamp * 1000).toISOString(),
+          },
+        },
+      });
+      expect(fetcher.mock.calls.map(([url]) => String(url))).toEqual([
+        "https://arweave.net/tx/" + file + "/status",
+        arweaveIndexUrl(file).toString(),
+        "https://arweave.net/tx/" + parent + "/status",
+        "https://arweave.net/block/hash/" + block.indep_hash,
+      ]);
+    },
+  );
+  it("never interprets a manifest or parent HTTP 400 as a bundle lookup", async () => {
+    const manifestFetch = bundledFetcher({ status: 400 });
+    expect(
+      (await verifyArweaveChronology(fileRecord, manifestFetch)).status,
+    ).toBe("unsupported");
+    expect(manifestFetch).toHaveBeenCalledTimes(1);
+    const parentFetch = vi
+      .fn()
+      .mockResolvedValueOnce(new Response(null, { status: 400 }))
+      .mockResolvedValueOnce(jsonResponse(bundle.index))
+      .mockResolvedValueOnce(new Response(null, { status: 400 }));
+    expect(
+      (await verifyFileArweaveChronology(sample, parentFetch)).status,
+    ).toBe("unsupported");
+    expect(parentFetch).toHaveBeenCalledTimes(3);
+  });
+  it.each([
+    ["unknown item", null],
+    ["missing parent", { ...bundle.index.data.transaction, bundledIn: null }],
+    ["missing block", { ...bundle.index.data.transaction, block: null }],
+    ["wrong item", { ...bundle.index.data.transaction, id: txId }],
+    [
+      "invalid parent",
+      { ...bundle.index.data.transaction, bundledIn: { id: "invalid" } },
+    ],
+    [
+      "cycle",
+      { ...bundle.index.data.transaction, bundledIn: { id: bundle.file } },
+    ],
+  ] as const)("keeps a 400 unresolved on %s", async (_, transaction) => {
+    const fetcher = bundledFetcher({
+      status: 400,
+      index: { data: { transaction } },
+    });
+    const result = await verifyFileArweaveChronology(sample, fetcher);
+    expect(["unsupported", "retryable"]).toContain(result.status);
+    expect(result.chronologyProvenance).toBeUndefined();
+    expect(fetcher).toHaveBeenCalledTimes(2);
+  });
+  it.each([
+    "membership",
+    "time",
+    "identity",
+    "height",
+    "pending",
+    "zero",
+    "index error",
+    "block error",
+  ])("does not report a date on %s failure after a file 400", async (mode) => {
+    const block = structuredClone(bundle.block);
+    if (mode === "membership") block.txs = [];
+    if (mode === "time") block.timestamp++;
+    if (mode === "height") block.height++;
+    if (mode === "identity") block.indep_hash = blockHash;
+    const fetcher = vi
+      .fn()
+      .mockResolvedValueOnce(new Response(null, { status: 400 }))
+      .mockResolvedValueOnce(
+        jsonResponse(bundle.index, mode === "index error" ? 400 : 200),
+      )
+      .mockResolvedValueOnce(
+        jsonResponse(
+          {
+            ...bundle.status,
+            number_of_confirmations: mode === "zero" ? 0 : 1,
+          },
+          mode === "pending" ? 202 : 200,
+        ),
+      )
+      .mockResolvedValueOnce(
+        jsonResponse(block, mode === "block error" ? 400 : 200),
+      );
+    const result = await verifyFileArweaveChronology(sample, fetcher);
+    expect(["mismatch", "unsupported", "retryable"]).toContain(result.status);
+    expect(result.chronologyProvenance).toBeUndefined();
+    expect(fetcher).toHaveBeenCalledTimes(
+      mode === "index error"
+        ? 2
+        : mode === "pending" || mode === "zero"
+          ? 3
+          : 4,
+    );
+  });
+});
+
+it("does not start bundle discovery for a fallback gateway HTTP 400", async () => {
+  const fetcher = vi
+    .fn()
+    .mockResolvedValueOnce(new Response(null, { status: 429 }))
+    .mockResolvedValueOnce(new Response(null, { status: 400 }));
+  const result = await verifyFileArweaveChronology(sample, fetcher);
+  expect(result.status).toBe("unsupported");
+  expect(result.source).toBe(
+    "https://turbo-gateway.com/tx/" + bundle.file + "/status",
+  );
+  expect(fetcher).toHaveBeenCalledTimes(2);
 });

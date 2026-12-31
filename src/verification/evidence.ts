@@ -204,7 +204,9 @@ export async function verifyRecord(
           ? hashCheck.hashProvenance!.coverage
           : hashCheck.status === "mismatch"
             ? "Manifest contents do not reproduce the recorded hash. A valid signature over that recorded hash does not resolve this mismatch; do not rely on the altered contents."
-            : "Manifest contents have not been independently recomputed. A valid platform signature authenticates the recorded hash, not the displayed metadata or file digests.",
+            : hashCheck.hashProvenance?.computedHash === record.manifestHash
+              ? hashCheck.explanation
+              : "Manifest contents have not been independently recomputed. A valid platform signature authenticates the recorded hash, not the displayed metadata or file digests.",
         ...checks
           .filter(
             (check) =>

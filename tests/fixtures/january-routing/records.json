@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "1.0.0-claim-particulars-v1-restricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "1.0.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "c69fe4f2dfd8db9d839c40a9d1445dbfb26837b967981ada4e0722228fc0f07d",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": true,
+        "doNotTrain": true,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)",
+        "robotsMeta": "noai, noimageai",
+        "rights": "TDM-RESERVED"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "aiTrainingRestrictions": {
+          "version": 1,
+          "aiOptOut": true,
+          "doNotTrain": true
+        },
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z",
+          "claimParticulars": {
+            "version": 1,
+            "copyright": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary",
+              "rightsDeclaration": "cc_by_nc",
+              "ownershipBasis": "authorized_representative",
+              "authorityDetails": "Synthetic submission for Example Creator.",
+              "preexistingMaterial": "A fictional place name.",
+              "newMaterial": "The descriptive text.",
+              "isAIAssisted": true,
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+              "isWorkMadeForHire": false
+            },
+            "work": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary"
+            },
+            "aiProvenance": {
+              "isAIAssisted": true,
+              "disclosedAt": "2026-12-30T17:02:00.000Z",
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+            },
+            "license": "CC Attribution NonCommercial (CC BY-NC)"
+          }
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "platformSignature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlQ2xhaW1QYXJ0aWN1bGFycyI6ImNsYWltLXBhcnRpY3VsYXJzLXYxIiwidWNlVHJhaW5pbmdQb2xpY3kiOiJ0cmFpbmluZy1wb2xpY3ktdjEifQ.xp_k8t_Y252DnECp0URdv7JoN7lnmBraTgciIo_A8H0.Fglk5hKAxY21SNmZyRHEWTzKmMpwMSTc1t1H6RJLzB7SgEdBQzPfPKovtU8c9SxdtgWTv73RFKxC8tTR-8VV9w",
+        "platformKeyKid": "synthetic-january-ec",
+        "platformPublicKeyRef": "synthetic-january-registry"
+      }
+    },
+    "canonicalUtf8Hex": "7b22616e63686f7273223a7b2261727765617665223a7b2274784964223a22227d7d2c226174746573746174696f6e73223a7b226169547261696e696e675265737472696374696f6e73223a7b2261694f70744f7574223a747275652c22646f4e6f74547261696e223a747275652c2276657273696f6e223a317d2c22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c22636c61696d506172746963756c617273223a7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c2276657273696f6e223a312c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d2c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c226175646974223a5b5d2c2266696c6573223a5b7b226279746573223a34382c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22312e302e30222c227369676e617475726573223a7b22706c6174666f726d5075626c69634b6579526566223a226465762d706c6174666f726d2d6b6579222c22706c6174666f726d5369676e6174757265223a22227d7d"
+  },
+  {
+    "id": "1.0.0-claim-particulars-v1-unrestricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "1.0.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "8e95f4c7b778820255dd5b3a6a6784995d0b0079b5e4e4a2f27ae5720da6688a",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": false,
+        "doNotTrain": false,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "aiTrainingRestrictions": {
+          "version": 1,
+          "aiOptOut": false,
+          "doNotTrain": false
+        },
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z",
+          "claimParticulars": {
+            "version": 1,
+            "copyright": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary",
+              "rightsDeclaration": "cc_by_nc",
+              "ownershipBasis": "authorized_representative",
+              "authorityDetails": "Synthetic submission for Example Creator.",
+              "preexistingMaterial": "A fictional place name.",
+              "newMaterial": "The descriptive text.",
+              "isAIAssisted": true,
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+              "isWorkMadeForHire": false
+            },
+            "work": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary"
+            },
+            "aiProvenance": {
+              "isAIAssisted": true,
+              "disclosedAt": "2026-12-30T17:02:00.000Z",
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+            },
+            "license": "CC Attribution NonCommercial (CC BY-NC)"
+          }
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "platformSignature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlQ2xhaW1QYXJ0aWN1bGFycyI6ImNsYWltLXBhcnRpY3VsYXJzLXYxIiwidWNlVHJhaW5pbmdQb2xpY3kiOiJ0cmFpbmluZy1wb2xpY3ktdjEifQ.jpX0x7d4ggJV3Vs6ameEmV0LAHm15OSi8nrlcg2maIo.lhKWCLG6rnU988s80GQYdvX-agQuqzbS121C9EqPb7ZdYdImDCH_wAfii43IA92xi1KJyAfojEd6MBfh58mMNw",
+        "platformKeyKid": "synthetic-january-ec",
+        "platformPublicKeyRef": "synthetic-january-registry"
+      }
+    },
+    "canonicalUtf8Hex": "7b22616e63686f7273223a7b2261727765617665223a7b2274784964223a22227d7d2c226174746573746174696f6e73223a7b226169547261696e696e675265737472696374696f6e73223a7b2261694f70744f7574223a66616c73652c22646f4e6f74547261696e223a66616c73652c2276657273696f6e223a317d2c22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c22636c61696d506172746963756c617273223a7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c2276657273696f6e223a312c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d2c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c226175646974223a5b5d2c2266696c6573223a5b7b226279746573223a34382c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22312e302e30222c227369676e617475726573223a7b22706c6174666f726d5075626c69634b6579526566223a226465762d706c6174666f726d2d6b6579222c22706c6174666f726d5369676e6174757265223a22227d7d"
+  },
+  {
+    "id": "2.0.0-claim-particulars-v1-restricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "2.0.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "95ddd22ba1c2a11a9f41a05ac876f63d2910e8264e87cea1618e8a4a08cb50e0",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": true,
+        "doNotTrain": true,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)",
+        "robotsMeta": "noai, noimageai",
+        "rights": "TDM-RESERVED"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "aiTrainingRestrictions": {
+          "version": 1,
+          "aiOptOut": true,
+          "doNotTrain": true
+        },
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z",
+          "claimParticulars": {
+            "version": 1,
+            "copyright": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary",
+              "rightsDeclaration": "cc_by_nc",
+              "ownershipBasis": "authorized_representative",
+              "authorityDetails": "Synthetic submission for Example Creator.",
+              "preexistingMaterial": "A fictional place name.",
+              "newMaterial": "The descriptive text.",
+              "isAIAssisted": true,
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+              "isWorkMadeForHire": false
+            },
+            "work": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary"
+            },
+            "aiProvenance": {
+              "isAIAssisted": true,
+              "disclosedAt": "2026-12-30T17:02:00.000Z",
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+            },
+            "license": "CC Attribution NonCommercial (CC BY-NC)"
+          }
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "classical": {
+          "algorithm": "ES256",
+          "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlQ2xhaW1QYXJ0aWN1bGFycyI6ImNsYWltLXBhcnRpY3VsYXJzLXYxIiwidWNlVHJhaW5pbmdQb2xpY3kiOiJ0cmFpbmluZy1wb2xpY3ktdjEifQ.ld3SK6HCoRqfQaBayHb2PSkQ6CZOh86hYY6KSgjLUOA.TBozuRLfE3NsGWUKNYXSnCYeMXDnLswqR9x824eMrin4m4CP3JUw09D38ZUwFXMd4VVGV4Xd_2Pd-78elMHN_g",
+          "publicKeyRef": "synthetic-january-registry"
+        },
+        "postQuantum": {
+          "algorithm": "ML-DSA-65",
+          "signature": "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",
+          "publicKeyRef": "synthetic-january-registry",
+          "libraryVersion": "@noble/post-quantum@0.4.1"
+        }
+      },
+      "metadata": {
+        "createdWith": "Evidence Manifest System v2.0",
+        "cryptoLibraries": {
+          "classical": "jose@5.10.0",
+          "postQuantum": "@noble/post-quantum@0.4.1"
+        }
+      }
+    },
+    "canonicalUtf8Hex": "7b22616e63686f7273223a7b2261727765617665223a7b2274784964223a22227d7d2c226174746573746174696f6e73223a7b226169547261696e696e675265737472696374696f6e73223a7b2261694f70744f7574223a747275652c22646f4e6f74547261696e223a747275652c2276657273696f6e223a317d2c22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c22636c61696d506172746963756c617273223a7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c2276657273696f6e223a312c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d2c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c226175646974223a5b5d2c2266696c6573223a5b7b226279746573223a34382c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22322e302e30222c227369676e617475726573223a7b22706c6174666f726d5075626c69634b6579526566223a226465762d706c6174666f726d2d6b6579222c22706c6174666f726d5369676e6174757265223a22227d7d"
+  },
+  {
+    "id": "2.0.0-claim-particulars-v1-unrestricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "2.0.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "c6aa6b79eac92dea332963ce11fc27e478c95f81a0b89e1d51206bb995635885",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": false,
+        "doNotTrain": false,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "aiTrainingRestrictions": {
+          "version": 1,
+          "aiOptOut": false,
+          "doNotTrain": false
+        },
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z",
+          "claimParticulars": {
+            "version": 1,
+            "copyright": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary",
+              "rightsDeclaration": "cc_by_nc",
+              "ownershipBasis": "authorized_representative",
+              "authorityDetails": "Synthetic submission for Example Creator.",
+              "preexistingMaterial": "A fictional place name.",
+              "newMaterial": "The descriptive text.",
+              "isAIAssisted": true,
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+              "isWorkMadeForHire": false
+            },
+            "work": {
+              "title": "Synthetic example - Café by the river",
+              "authorName": "Example Creator",
+              "creationDate": "2026-12-28",
+              "creationMode": "written",
+              "workCategory": "literary"
+            },
+            "aiProvenance": {
+              "isAIAssisted": true,
+              "disclosedAt": "2026-12-30T17:02:00.000Z",
+              "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+            },
+            "license": "CC Attribution NonCommercial (CC BY-NC)"
+          }
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "classical": {
+          "algorithm": "ES256",
+          "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlQ2xhaW1QYXJ0aWN1bGFycyI6ImNsYWltLXBhcnRpY3VsYXJzLXYxIiwidWNlVHJhaW5pbmdQb2xpY3kiOiJ0cmFpbmluZy1wb2xpY3ktdjEifQ.xqpreerJLeozKWPOEfwn5HjJX4GguJ4dUSBruZVjWIU.r4MyQBuYgV1nrLCzqGQNkTq0pHe98xlY4K5UDqjvzfGhfeCwyQyOEcgd4Wac3xk6IDlS-FbhSO-wqkU4_GW1MA",
+          "publicKeyRef": "synthetic-january-registry"
+        },
+        "postQuantum": {
+          "algorithm": "ML-DSA-65",
+          "signature": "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",
+          "publicKeyRef": "synthetic-january-registry",
+          "libraryVersion": "@noble/post-quantum@0.4.1"
+        }
+      },
+      "metadata": {
+        "createdWith": "Evidence Manifest System v2.0",
+        "cryptoLibraries": {
+          "classical": "jose@5.10.0",
+          "postQuantum": "@noble/post-quantum@0.4.1"
+        }
+      }
+    },
+    "canonicalUtf8Hex": "7b22616e63686f7273223a7b2261727765617665223a7b2274784964223a22227d7d2c226174746573746174696f6e73223a7b226169547261696e696e675265737472696374696f6e73223a7b2261694f70744f7574223a66616c73652c22646f4e6f74547261696e223a66616c73652c2276657273696f6e223a317d2c22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c22636c61696d506172746963756c617273223a7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c2276657273696f6e223a312c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d2c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c226175646974223a5b5d2c2266696c6573223a5b7b226279746573223a34382c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22322e302e30222c227369676e617475726573223a7b22706c6174666f726d5075626c69634b6579526566223a226465762d706c6174666f726d2d6b6579222c22706c6174666f726d5369676e6174757265223a22227d7d"
+  },
+  {
+    "id": "1.1.0-extended-v1-restricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "1.1.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "recordDetails": {
+        "format": "extended-v1",
+        "copyright": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary",
+          "rightsDeclaration": "cc_by_nc",
+          "ownershipBasis": "authorized_representative",
+          "authorityDetails": "Synthetic submission for Example Creator.",
+          "preexistingMaterial": "A fictional place name.",
+          "newMaterial": "The descriptive text.",
+          "isAIAssisted": true,
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+          "extendedRecordDetails": "Synthetic edition for comparison.",
+          "isWorkMadeForHire": false
+        },
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "ad461708ac1bc4060b26c326c61ccac84b809234cefed3aac481e428f6f9010c",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": true,
+        "doNotTrain": true,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)",
+        "robotsMeta": "noai, noimageai",
+        "rights": "TDM-RESERVED"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "platformSignature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlUmVjb3JkRm9ybWF0IjoiZXh0ZW5kZWQtdjEiLCJjcml0IjpbInVjZVJlY29yZEZvcm1hdCJdfQ.rUYXCKwbxAYLJsMmxhzKyEuAkjTO_tOqxIHkKPb5AQw.vNR8mZ9zE50JiLDdAdyqiq6iChAF7_DZObsCQOOlzvVbtK5vYj5PS25iMXD-Aa6tDwsFWoOruPDg6F-8HaYEJQ",
+        "platformKeyKid": "synthetic-january-ec",
+        "platformPublicKeyRef": "synthetic-january-registry"
+      }
+    },
+    "canonicalUtf8Hex": "7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22616e63686f7273223a7b2266696c6553746f72616765223a7b22636f6e74656e7448617368223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031222c2270726f7669646572223a2261727765617665222c2274784964223a2258585858585858585858585858585858585858585858585858585858585858585858585858585858585858227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c2266696c6573223a5b7b226279746573223a34382c22657874656e73696f6e223a222e747874222c22657874656e73696f6e4d6174636865734d696d6554797065223a747275652c2266696c6543617465676f7279223a22444f43554d454e54222c2266696c656e616d65223a2273796e7468657469632d6578616d706c652e747874222c22666f726d617456616c696461746564223a747275652c226d696d6554797065223a22746578742f706c61696e222c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c2267656e6572617465644279223a7b226170706c69636174696f6e223a224362795543452045766964656e6365204d616e69666573742053797374656d222c226170706c69636174696f6e4964223a22434259554345222c2267656e6572617465644174223a22323032362d31322d33305431373a30323a30302e3030305a222c2276657273696f6e223a22312e302e30227d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c226d616e696665737456657273696f6e223a312c22706f6c696379223a7b2261694f70744f7574223a747275652c22646f4e6f74547261696e223a747275652c226566666563746976654174223a22323032362d31322d33305431373a30313a30302e3030305a222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c22706f6c69637956657273696f6e223a22312e302e30222c22726967687473223a2254444d2d5245534552564544222c22726f626f74734d657461223a226e6f61692c206e6f696d6167656169227d2c227265636f726444657461696c73223a7b22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22657874656e6465645265636f726444657461696c73223a2253796e7468657469632065646974696f6e20666f7220636f6d70617269736f6e2e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c22666f726d6174223a22657874656e6465642d7631222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329227d2c22726567697374726174696f6e54696d657374616d70223a22323032362d31322d33305431373a30303a30302e3030305a222c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22312e312e30222c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d"
+  },
+  {
+    "id": "1.1.0-extended-v1-unrestricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "1.1.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "recordDetails": {
+        "format": "extended-v1",
+        "copyright": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary",
+          "rightsDeclaration": "cc_by_nc",
+          "ownershipBasis": "authorized_representative",
+          "authorityDetails": "Synthetic submission for Example Creator.",
+          "preexistingMaterial": "A fictional place name.",
+          "newMaterial": "The descriptive text.",
+          "isAIAssisted": true,
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+          "extendedRecordDetails": "Synthetic edition for comparison.",
+          "isWorkMadeForHire": false
+        },
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "c36b622400308ee2fb12d6970859eb04b16fca9e992e03dc7ce9eeb4e0a0ece4",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": false,
+        "doNotTrain": false,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "platformSignature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlUmVjb3JkRm9ybWF0IjoiZXh0ZW5kZWQtdjEiLCJjcml0IjpbInVjZVJlY29yZEZvcm1hdCJdfQ.w2tiJAAwjuL7EtaXCFnrBLFvyp6ZLgPcfOnutOCg7OQ.HAbrfUQ9GKQGYaHeRObwOgKKHL6J4H0RyizTPB9BLR0oRuc-v9MjJSxeK8h2Qs9FKvCDj77TKpavNVYJ6UgOug",
+        "platformKeyKid": "synthetic-january-ec",
+        "platformPublicKeyRef": "synthetic-january-registry"
+      }
+    },
+    "canonicalUtf8Hex": "7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22616e63686f7273223a7b2266696c6553746f72616765223a7b22636f6e74656e7448617368223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031222c2270726f7669646572223a2261727765617665222c2274784964223a2258585858585858585858585858585858585858585858585858585858585858585858585858585858585858227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c2266696c6573223a5b7b226279746573223a34382c22657874656e73696f6e223a222e747874222c22657874656e73696f6e4d6174636865734d696d6554797065223a747275652c2266696c6543617465676f7279223a22444f43554d454e54222c2266696c656e616d65223a2273796e7468657469632d6578616d706c652e747874222c22666f726d617456616c696461746564223a747275652c226d696d6554797065223a22746578742f706c61696e222c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c2267656e6572617465644279223a7b226170706c69636174696f6e223a224362795543452045766964656e6365204d616e69666573742053797374656d222c226170706c69636174696f6e4964223a22434259554345222c2267656e6572617465644174223a22323032362d31322d33305431373a30323a30302e3030305a222c2276657273696f6e223a22312e302e30227d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c226d616e696665737456657273696f6e223a312c22706f6c696379223a7b2261694f70744f7574223a66616c73652c22646f4e6f74547261696e223a66616c73652c226566666563746976654174223a22323032362d31322d33305431373a30313a30302e3030305a222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c22706f6c69637956657273696f6e223a22312e302e30227d2c227265636f726444657461696c73223a7b22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22657874656e6465645265636f726444657461696c73223a2253796e7468657469632065646974696f6e20666f7220636f6d70617269736f6e2e222c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c22666f726d6174223a22657874656e6465642d7631222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329227d2c22726567697374726174696f6e54696d657374616d70223a22323032362d31322d33305431373a30303a30302e3030305a222c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22312e312e30222c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d"
+  },
+  {
+    "id": "2.1.0-extended-v1-restricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "2.1.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "recordDetails": {
+        "format": "extended-v1",
+        "copyright": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary",
+          "rightsDeclaration": "cc_by_nc",
+          "ownershipBasis": "authorized_representative",
+          "authorityDetails": "Synthetic submission for Example Creator.",
+          "preexistingMaterial": "A fictional place name.",
+          "newMaterial": "The descriptive text.",
+          "isAIAssisted": true,
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+          "extendedRecordDetails": "Synthetic edition for comparison.",
+          "isWorkMadeForHire": false,
+          "fingerprintLink": {
+            "recordId": "fp_00000000000000000000000000000000",
+            "receivedAt": "2026-12-29T08:30:00.000Z",
+            "version": "revised",
+            "changes": "Revised the opening line in this synthetic example."
+          }
+        },
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "7ad233b5db50b0ad8455cac69989e7d18610fee806f832105822b49a4799d61e",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": true,
+        "doNotTrain": true,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)",
+        "robotsMeta": "noai, noimageai",
+        "rights": "TDM-RESERVED"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "classical": {
+          "algorithm": "ES256",
+          "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlUmVjb3JkRm9ybWF0IjoiZXh0ZW5kZWQtdjEiLCJjcml0IjpbInVjZVJlY29yZEZvcm1hdCJdfQ.etIztdtQsK2EVcrGmYnn0YYQ_ugG-DIQWCK0mkeZ1h4._PV23hJU09zvnufmMTg86S9ym2XBTYV6HaspiFRXuj9eKDPcrzxW1XTwx5LWVxnWNzjVjH7h2-jW0DsZNePn3Q",
+          "publicKeyRef": "synthetic-january-registry"
+        },
+        "postQuantum": {
+          "algorithm": "ML-DSA-65",
+          "signature": "c1x265BhfyB9FHeTrlVTe//MoQvjQUVdUvyWAXHYpCSItGgcm9Ms1fAVHAQt1KokMAq88x4zUAQ4LmYwYwleEMRLThB79PDuK/NoNdFiWJI0Sx06qcu0h9kKcr+54yoLUn+2a8MSc/0ua+vSM7DJvlJP+bZFVLm7ZHEaMijzsabmyNyJj63KnHW2pEutpJWNSxZhThNDmPpwRU7IWyVPUswC1F1KGVvwXodRmvj2U7KMwWJXZCC6J324sqSQa5cdb+csVW9ZUQgtdbiH8rsb/urvLFMyMHcRcP/gKbwKzyUCRDn8sz3OPTfsnMAm8Dt9Qx5EA3yFVeDI+u2dkhWg3WeBDal2LtoFaEgeNzRwEz//1IWHe4I4VI1v3iUa4OUrEOsXYlTR9dydGCzxeSNjAbB47SXYel/lF23H10bEEtWDT87iU9fWCO79FrJtD3Pwc5InhnrLhMiIe5CLdJAYqmYo06+CIChvRj4G5C/EF/eNMqyDHlNB3RnorWE9NVfJSpdi6fhB04zr3umLNpsGnzqbIXVUk6nN0OxLaL0flAbPvEzabXiZHQ0azlF5oPGLMG2fgSFOFTIiBA/MXQe87/MFORlqdIA9NAAkthMOLcAtebKYK0Kc2indYqCb0IvNKzznlL6qvLyFCwG8+RkB0TyTpcQbNYd8F1aXNAZF2JANNdnFx12mcg8noaqjvNf+zrKMFQOKe7PjpbJPWzMBF3vy4bt+hep5L+ZY3aXNA/gLifTZ0/dO3+nb/EN4hmZ/eUb5q9Ze2sQHFYNPiXjPa5grkhUpaCUpGwQtW1dpiy9MpXOOCHbmvCX1njA58tR6Ck3fo/hyK2EPufFs16Z6Uu1O4vRwZM2DdFoaFEPPdeCCRBAuoZBvOS+x2f8u3LRUnwu++VH0fGt1yTQqLmasjJnGWQcZti1x98kye2Sz9cmgFoRSwFP2Udk7VysT/eVxJy8bsHaVo1TlOnyyxwzFuYcytji+X39o/HrHjDXC2C0FdnBspERWMaASSLZIibhTop/XyDX17O3aL+Xo6mcUnl/MBxdA3vUlvd43OJMsrZilECuYr7CT2sHZsuGGtQAD7Uk5nNckMonORCsbYqzuqz/nvcEmsXJPM3cWSNHBsmUw5M8G4M9iJA3aCLLaOcgBrntv5+r+mM/9Vsk7CMbXVNdicicFUOnGdRI9d+VM6NKo2mBf85sjAomu0BERXXsZuiiYImcoZ1eWmvTWHDIzIJeS94LAkLlv9Ug4xvuG1pZiZetI+Xp5MGMDDUHDTpLeUhyec+IE57/VOxpw47goUp8NhmpvFHNcVk+wAjMlQk0KhY8ubAUVv1f47e2oASGiENWHbsbfReeaBCYAHlU2oEqSUoZBBpndMZMbtTgbdLReZombtJu11xp4Nw175PTryjECiUHcEWcgGQyw+Nr6RgaTHUih4++w8/4ZTtGglYSkqnzvuKaWEC2YPAUPbXsUp/aCMZP8hslzH50nppc2FleccE/Peb8Qpthc7fN/uAfo7lRHH/fWeYwbsSirEHP5urc/TcbjgRjXSaht/H68tP8WefEdIK1x00G37zUNal5uTJht5HQ5mjhD2kHMkBJ1gz/59BOvPD/xclGgmcdjGvsOE8fcTI6dEq8yq26Daf5IJjNqeXCa+GABm+8d/6I7P15SLCaRvrG2mg8MKQGUgX8tEw0befIzZNFAJqosLEHX5H8X6740rwhitdHYRgnsIQqMi0DVkqfcafg69qHrBcEU9OLBxO8VVNS8hTp3Yr8zH+MpNOeRmz7k46Y2Gm49SmBFopKrampXBXerUAsYDMGPpZb+gGMBFapjUgvdNESxQw+2/D2U9OID53TYJhmIHwvNHD+LHWVgAZiFkqp/1bz3gPmH+JcEHa15D3A+1RG7nFxYh+3d235bu40+PCVNWe6EfUhnfHri8QJ9eIdNJ0pIlhNhS1PYLpNlM37cmxl7iQfGI2EKStyC1HWrqsbQ1thrqPbP8wkjvpLKyhdsQ/RPHtvXVAo6ExQT8o1psQAYF4o/uNutNzjea1Ma0eP6Fh3Gnuxs5Ef96NrJhCZTRe8a5ZONCVYbdVPMvprS11fE22h+C62Z/a6L1o9NUMGF+u/r5UyKSWb7KlJWkvIYxJzsJA6joRl3rlXLxSUlKOxDscgFdbyRZ8gx3xt6T8EIPdLcF6O9jOW3BZkvipvMa8nrR9aRL1C7zmoyS88OzeO+bjE2W3z1ixKbTBboozGePIKejsTwYnwzukR63elF2DTOdh9rrHHFU2t3juyCJzxjUUuAP7AiaoFl8oh7gmf7j64wysCn11peUXHrZQ9C7qh7QrNv6tuEviI1ICg7YpqLm40/HFc8ESbu030ur65Ar/O/Zozg9+qX+vXXeq7Awt6jqfJUR3UzSmmwkmtklh0wrXnybKW/yO/wrro48px7Nn7zUQkSxF6MDLjXyWRVMDXjtWFACqa4LcfxsAbsrIQtDB5XripIIm8owLn3E164Z3UdPHQIfK/hTVYdeA6RgRAqRrkKYKM/lOpPI0cGM4sU5lq/6MIDfSOlaj45fQmxRIksU7RtD5k6t++MODS98F8o8j+KJhmI9r8+EmW7HO8toex26UB6Fr8efMZogIKXINoMZE8lTpMvlbAvzZrEjOLivDSZqEHVpG6GrJk+Uvngmp8mEf5CjURoJQLeyP72gnxBsiaSbw9+QGzlogYPrvGQZFyt1BIXHGzOoaOEnqLGJ6blKcIx586TlzX1gWLLf60FLwRKWUqjIOSojYv9rSsobBEfbFo9kHpJdKMGOUdaCZASJbWQmKVNqH6TFBraiSJQLv6gEDXuhgrhpQgEOCcMUnZYsuf1g77RwWC81QloOIO8Z1asH/QrtmdVRq87PGlee3WsrCRyzkrfz+0URwRm58jz2rAvRDmEQ/DCiAAXySAhohSt3oq/Uh1w5bK8y1aopu5NMAgKp57+RjLuZcoQ2Z/eNYdPTnQS0wsfjOYte5VMNfqpgOAh+l7iwE9OCi7rNlFpPVKjKjyCaYMP3ko//+WzPnQhOd6qeHlW9O4/Qf59nj4qnERuIcUahbM09j73GBBMwj+YAgx18AdQU8Mgn4UdLgn6l6zsVjET5nAoPmaLmJ3LSgV81pxTyj1JsozauaW7yg3vhydie2gVFyZyiBWSvBGi0S4VBuBHpH6YkDH7jFUOSFKTNS/HcBshVyY9kby7epBZtZhCLbyJnR40RFAArG6Kai8/3pijkxWI//5WByzvV2X0e2UalMTMlZ/QrdGmw4hOyqzDs2a+TNQ1+YVrZuF/kh4MAuHYwPS9kT/zmEq4uD15gzAi97EJaGZ7mp4GR8pheLkm7JYR9dQqq9gHmNKXAG40I1KdK10MorKVeeOY/O8bJHRxBUvMhIB0kGlptr8E6U4oVQZbbiArLyqGNDtGe7ryliWYLh2qwSRwM4+WGTMbwuzAapOtjLuVhb0g7luME4gHxrGH5k06nGLuvB8/SjKeJsDdnp+vGhF2IqPOgXPcXDLpYydNW3ySYx3iqhCdedl4HMufRmcJSnjs9sVUbI9vPRSnFisZAEbfsca6sQlQDRzK5D9pIleU15Ida0zobKxPKhjX02SxDnPUB+8JVzSlMpC1/qcq42Ux/kjCZYpYUFhFouJVc6NF+UPoR3Rkjj9tIzBSzmdvScGEVl9xSjTk3YV6eMh0GI4ljrF3gwmJDOKMh5//Q+5Fv107x7j/PPzmrEDWFU9Lcyn2djWyKYj7OwHttNzUQNMauvMLE+KIs8e71L6woWHPBITTqs7G8x6Z7J2rAhh2gM3SlNv0CFBqbEmeH1Xfpbb7jzAzXROvhE5OZdccIcNDElxrv72Ox/7I/cIQEE0pcsGXoCUEr/qtQEJ/mje5b4G5V3lOAbR2am4deMzgWdcZFlNEO99U3rYde6hzFS+msw57v97SMh4IfJ6GjWTZZhD3zGTcls0dGjp8ZwBvtq6puwyRdNoxh6E5qwunNBS6EJPj21DIyxbQ93M63kSZrMpUFKlmN3PB35C66/MXQkGhwb6xiju0ZS1Dopkd7oLrFyjxJYiUOsctwJgPDPc6tlNw77FWuNIToiX6Dkc7wY635vwNhmEKPvXJcCwvOseTx/V2AnNe3As1Wn1/STBs75zhNSuyiWJyGhVtCde+sMIS0N7HJNy13khtMs8gs7PirFFWVUlpwXcV+jkgtpEyaLMVQ2m2MqhqY2YdIZpZ6O7C5JU+YHQvDeVNysqdeArvnQGMi5JoHqt3k5E2Ex5BtQIYUlPSiR6ggKde2Xmzf9CWgX2tiM8sTt3KgFBKgTQ9JffYLNio1YMQGgBeiKQfJTxPip3PMD1YXprX6PNhqrPU1QXc5/T3L0OT0wxJWXaAw8rd8foAAAAAAAAAAAAAAAAAAAAABw8UGR0n",
+          "publicKeyRef": "synthetic-january-registry",
+          "libraryVersion": "@noble/post-quantum@0.4.1"
+        }
+      },
+      "metadata": {
+        "createdWith": "Evidence Manifest System v2.0",
+        "cryptoLibraries": {
+          "classical": "jose@5.10.0",
+          "postQuantum": "@noble/post-quantum@0.4.1"
+        }
+      }
+    },
+    "canonicalUtf8Hex": "7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22616e63686f7273223a7b2266696c6553746f72616765223a7b22636f6e74656e7448617368223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031222c2270726f7669646572223a2261727765617665222c2274784964223a2258585858585858585858585858585858585858585858585858585858585858585858585858585858585858227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c2266696c6573223a5b7b226279746573223a34382c22657874656e73696f6e223a222e747874222c22657874656e73696f6e4d6174636865734d696d6554797065223a747275652c2266696c6543617465676f7279223a22444f43554d454e54222c2266696c656e616d65223a2273796e7468657469632d6578616d706c652e747874222c22666f726d617456616c696461746564223a747275652c226d696d6554797065223a22746578742f706c61696e222c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c2267656e6572617465644279223a7b226170706c69636174696f6e223a224362795543452045766964656e6365204d616e69666573742053797374656d222c226170706c69636174696f6e4964223a22434259554345222c2267656e6572617465644174223a22323032362d31322d33305431373a30323a30302e3030305a222c2276657273696f6e223a22312e302e30227d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c226d616e696665737456657273696f6e223a312c226d65746164617461223a7b226372656174656457697468223a2245766964656e6365204d616e69666573742053797374656d2076322e30222c2263727970746f4c6962726172696573223a7b22636c6173736963616c223a226a6f736540352e31302e30222c22706f73745175616e74756d223a22406e6f626c652f706f73742d7175616e74756d40302e342e31227d7d2c22706f6c696379223a7b2261694f70744f7574223a747275652c22646f4e6f74547261696e223a747275652c226566666563746976654174223a22323032362d31322d33305431373a30313a30302e3030305a222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c22706f6c69637956657273696f6e223a22312e302e30222c22726967687473223a2254444d2d5245534552564544222c22726f626f74734d657461223a226e6f61692c206e6f696d6167656169227d2c227265636f726444657461696c73223a7b22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22657874656e6465645265636f726444657461696c73223a2253796e7468657469632065646974696f6e20666f7220636f6d70617269736f6e2e222c2266696e6765727072696e744c696e6b223a7b226368616e676573223a225265766973656420746865206f70656e696e67206c696e6520696e20746869732073796e746865746963206578616d706c652e222c2272656365697665644174223a22323032362d31322d32395430383a33303a30302e3030305a222c227265636f72644964223a2266705f3030303030303030303030303030303030303030303030303030303030303030222c2276657273696f6e223a2272657669736564227d2c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c22666f726d6174223a22657874656e6465642d7631222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329227d2c22726567697374726174696f6e54696d657374616d70223a22323032362d31322d33305431373a30303a30302e3030305a222c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22322e312e30222c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d"
+  },
+  {
+    "id": "2.1.0-extended-v1-unrestricted",
+    "manifest": {
+      "schema": "uce.evidence.manifest",
+      "schemaVersion": "2.1.0",
+      "manifestVersion": 1,
+      "registrationTimestamp": "2026-12-30T17:00:00.000Z",
+      "generatedBy": {
+        "application": "CbyUCE Evidence Manifest System",
+        "applicationId": "CBYUCE",
+        "version": "1.0.0",
+        "generatedAt": "2026-12-30T17:02:00.000Z"
+      },
+      "work": {
+        "title": "Synthetic example - Café by the river",
+        "authorName": "Example Creator",
+        "creationDate": "2026-12-28",
+        "creationMode": "written",
+        "workCategory": "literary"
+      },
+      "recordDetails": {
+        "format": "extended-v1",
+        "copyright": {
+          "title": "Synthetic example - Café by the river",
+          "authorName": "Example Creator",
+          "creationDate": "2026-12-28",
+          "creationMode": "written",
+          "workCategory": "literary",
+          "rightsDeclaration": "cc_by_nc",
+          "ownershipBasis": "authorized_representative",
+          "authorityDetails": "Synthetic submission for Example Creator.",
+          "preexistingMaterial": "A fictional place name.",
+          "newMaterial": "The descriptive text.",
+          "isAIAssisted": true,
+          "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions.",
+          "extendedRecordDetails": "Synthetic edition for comparison.",
+          "isWorkMadeForHire": false,
+          "fingerprintLink": {
+            "recordId": "fp_00000000000000000000000000000000",
+            "receivedAt": "2026-12-29T08:30:00.000Z",
+            "version": "revised",
+            "changes": "Revised the opening line in this synthetic example."
+          }
+        },
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "files": [
+        {
+          "bytes": 48,
+          "sha256": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+          "filename": "synthetic-example.txt",
+          "mimeType": "text/plain",
+          "extension": ".txt",
+          "fileCategory": "DOCUMENT",
+          "extensionMatchesMimeType": true,
+          "formatValidated": true
+        }
+      ],
+      "hashes": {
+        "merkleRoot": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201",
+        "manifestHash": "8afff894a996ecf77ebcd849e925182a78ed18e3a840f5ee4a03e044fb7530f2",
+        "algorithm": "sha256",
+        "canonicalization": "RFC8785"
+      },
+      "identity": {
+        "assurance": {
+          "level": "IAL1",
+          "methods": ["authenticated_account"],
+          "verifiedAt": "2026-12-30T17:02:00.000Z"
+        }
+      },
+      "aiProvenance": {
+        "isAIAssisted": true,
+        "disclosedAt": "2026-12-30T17:02:00.000Z",
+        "aiCreativeProcess": "The fictional author reviewed AI spelling suggestions."
+      },
+      "policy": {
+        "aiOptOut": false,
+        "doNotTrain": false,
+        "policyVersion": "1.0.0",
+        "effectiveAt": "2026-12-30T17:01:00.000Z",
+        "license": "CC Attribution NonCommercial (CC BY-NC)"
+      },
+      "anchors": {
+        "arweave": {
+          "txId": ""
+        },
+        "fileStorage": {
+          "provider": "arweave",
+          "txId": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "contentHash": "ab86150e8cc988c9a8065005f6b34237ebed7c957fb0c4bf115b3647b7621201"
+        }
+      },
+      "audit": [
+        {
+          "event": "upload",
+          "at": "2026-12-30T17:00:00.000Z",
+          "by": "creator"
+        },
+        {
+          "event": "file.stored",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system",
+          "ref": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "provider": "arweave"
+        },
+        {
+          "event": "manifest.generated",
+          "at": "2026-12-30T17:02:00.000Z",
+          "by": "system"
+        }
+      ],
+      "attestations": {
+        "claimantAdoption": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I have reviewed the displayed file fingerprint and claim particulars. I represent and warrant that those particulars are accurate to the best of my knowledge and that I have authority to submit this work and make these statements. I adopt this attestation as my statement concerning this work.",
+          "textHash": "ef4c849a891c78a257801c3eaba825d233ced1da0da27527f686df4775f9b196",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        },
+        "publicPermanence": {
+          "accepted": true,
+          "version": "1.3.1",
+          "text": "I understand that this file and its UCE Record will be public and cannot be deleted from the underlying permanent network.",
+          "textHash": "b76b2ed44856d7903c7c737d3ea7910f3f9c553751c3be149566be893bf20746",
+          "acceptedAt": "2026-12-30T17:01:00.000Z"
+        }
+      },
+      "signatures": {
+        "classical": {
+          "algorithm": "ES256",
+          "jws": "eyJhbGciOiJFUzI1NiIsImtpZCI6InN5bnRoZXRpYy1qYW51YXJ5LWVjIiwidHlwIjoiSldTIiwidWNlUmVjb3JkRm9ybWF0IjoiZXh0ZW5kZWQtdjEiLCJjcml0IjpbInVjZVJlY29yZEZvcm1hdCJdfQ.iv_4lKmW7Pd-vNhJ6SUYKnjtGOOoQPXuSgPgRPt1MPI.GhggEs--0We2YfU8B6U9SMVYy2Q-Yphj_nkJkHGiefLV-5aLBuF8ZhHNsU5PHFlY3HANKqx4AYd2l8kkUXTOuw",
+          "publicKeyRef": "synthetic-january-registry"
+        },
+        "postQuantum": {
+          "algorithm": "ML-DSA-65",
+          "signature": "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",
+          "publicKeyRef": "synthetic-january-registry",
+          "libraryVersion": "@noble/post-quantum@0.4.1"
+        }
+      },
+      "metadata": {
+        "createdWith": "Evidence Manifest System v2.0",
+        "cryptoLibraries": {
+          "classical": "jose@5.10.0",
+          "postQuantum": "@noble/post-quantum@0.4.1"
+        }
+      }
+    },
+    "canonicalUtf8Hex": "7b22616950726f76656e616e6365223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22646973636c6f7365644174223a22323032362d31322d33305431373a30323a30302e3030305a222c22697341494173736973746564223a747275657d2c22616e63686f7273223a7b2266696c6553746f72616765223a7b22636f6e74656e7448617368223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031222c2270726f7669646572223a2261727765617665222c2274784964223a2258585858585858585858585858585858585858585858585858585858585858585858585858585858585858227d7d2c226174746573746174696f6e73223a7b22636c61696d616e7441646f7074696f6e223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920686176652072657669657765642074686520646973706c617965642066696c652066696e6765727072696e7420616e6420636c61696d20706172746963756c6172732e204920726570726573656e7420616e642077617272616e7420746861742074686f736520706172746963756c6172732061726520616363757261746520746f207468652062657374206f66206d79206b6e6f776c6564676520616e6420746861742049206861766520617574686f7269747920746f207375626d6974207468697320776f726b20616e64206d616b652074686573652073746174656d656e74732e20492061646f70742074686973206174746573746174696f6e206173206d792073746174656d656e7420636f6e6365726e696e67207468697320776f726b2e222c227465787448617368223a2265663463383439613839316337386132353738303163336561626138323564323333636564316461306461323735323766363836646634373735663962313936222c2276657273696f6e223a22312e332e31227d2c227075626c69635065726d616e656e6365223a7b226163636570746564223a747275652c2261636365707465644174223a22323032362d31322d33305431373a30313a30302e3030305a222c2274657874223a224920756e6465727374616e64207468617420746869732066696c6520616e642069747320554345205265636f72642077696c6c206265207075626c696320616e642063616e6e6f742062652064656c657465642066726f6d2074686520756e6465726c79696e67207065726d616e656e74206e6574776f726b2e222c227465787448617368223a2262373662326564343438353664373930336337633733376433656137393130663366396335353337353163336265313439353636626538393362663230373436222c2276657273696f6e223a22312e332e31227d7d2c2266696c6573223a5b7b226279746573223a34382c22657874656e73696f6e223a222e747874222c22657874656e73696f6e4d6174636865734d696d6554797065223a747275652c2266696c6543617465676f7279223a22444f43554d454e54222c2266696c656e616d65223a2273796e7468657469632d6578616d706c652e747874222c22666f726d617456616c696461746564223a747275652c226d696d6554797065223a22746578742f706c61696e222c22736861323536223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d5d2c2267656e6572617465644279223a7b226170706c69636174696f6e223a224362795543452045766964656e6365204d616e69666573742053797374656d222c226170706c69636174696f6e4964223a22434259554345222c2267656e6572617465644174223a22323032362d31322d33305431373a30323a30302e3030305a222c2276657273696f6e223a22312e302e30227d2c22686173686573223a7b22616c676f726974686d223a22736861323536222c2263616e6f6e6963616c697a6174696f6e223a2252464338373835222c226d65726b6c65526f6f74223a2261623836313530653863633938386339613830363530303566366233343233376562656437633935376662306334626631313562333634376237363231323031227d2c226964656e74697479223a7b226173737572616e6365223a7b226c6576656c223a2249414c31222c226d6574686f6473223a5b2261757468656e746963617465645f6163636f756e74225d2c2276657269666965644174223a22323032362d31322d33305431373a30323a30302e3030305a227d7d2c226d616e696665737456657273696f6e223a312c226d65746164617461223a7b226372656174656457697468223a2245766964656e6365204d616e69666573742053797374656d2076322e30222c2263727970746f4c6962726172696573223a7b22636c6173736963616c223a226a6f736540352e31302e30222c22706f73745175616e74756d223a22406e6f626c652f706f73742d7175616e74756d40302e342e31227d7d2c22706f6c696379223a7b2261694f70744f7574223a66616c73652c22646f4e6f74547261696e223a66616c73652c226566666563746976654174223a22323032362d31322d33305431373a30313a30302e3030305a222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329222c22706f6c69637956657273696f6e223a22312e302e30227d2c227265636f726444657461696c73223a7b22636f70797269676874223a7b226169437265617469766550726f63657373223a225468652066696374696f6e616c20617574686f72207265766965776564204149207370656c6c696e672073756767657374696f6e732e222c22617574686f724e616d65223a224578616d706c652043726561746f72222c22617574686f7269747944657461696c73223a2253796e746865746963207375626d697373696f6e20666f72204578616d706c652043726561746f722e222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c22657874656e6465645265636f726444657461696c73223a2253796e7468657469632065646974696f6e20666f7220636f6d70617269736f6e2e222c2266696e6765727072696e744c696e6b223a7b226368616e676573223a225265766973656420746865206f70656e696e67206c696e6520696e20746869732073796e746865746963206578616d706c652e222c2272656365697665644174223a22323032362d31322d32395430383a33303a30302e3030305a222c227265636f72644964223a2266705f3030303030303030303030303030303030303030303030303030303030303030222c2276657273696f6e223a2272657669736564227d2c22697341494173736973746564223a747275652c226973576f726b4d616465466f7248697265223a66616c73652c226e65774d6174657269616c223a2254686520646573637269707469766520746578742e222c226f776e6572736869704261736973223a22617574686f72697a65645f726570726573656e746174697665222c227072656578697374696e674d6174657269616c223a22412066696374696f6e616c20706c616365206e616d652e222c227269676874734465636c61726174696f6e223a2263635f62795f6e63222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d2c22666f726d6174223a22657874656e6465642d7631222c226c6963656e7365223a224343204174747269627574696f6e204e6f6e436f6d6d65726369616c202843432042592d4e4329227d2c22726567697374726174696f6e54696d657374616d70223a22323032362d31322d33305431373a30303a30302e3030305a222c22736368656d61223a227563652e65766964656e63652e6d616e6966657374222c22736368656d6156657273696f6e223a22322e312e30222c22776f726b223a7b22617574686f724e616d65223a224578616d706c652043726561746f72222c226372656174696f6e44617465223a22323032362d31322d3238222c226372656174696f6e4d6f6465223a227772697474656e222c227469746c65223a2253796e746865746963206578616d706c65202d20436166c3a920627920746865207269766572222c22776f726b43617465676f7279223a226c69746572617279227d7d"
+  }
+]

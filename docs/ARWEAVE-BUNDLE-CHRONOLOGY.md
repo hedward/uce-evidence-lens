@@ -1,9 +1,30 @@
-# Arweave bundle chronology — release 1.1.2
+# Arweave bundle chronology
+
+## December 30, 2026 local browser update
+
+The initial status lookup for a valid, explicit Arweave file-storage ID can
+return HTTP 400 even when the index identifies the file as a bundled item.
+For this one response from the primary gateway, Lens now tries the existing
+fixed index query. It requires the exact requested ID, a valid parent AND
+block metadata from the index, a confirmed root with positive confirmations,
+matching block identity, height and time, and root membership. A successful
+lookup reports the parent block time with the source and path. It cannot
+establish inclusion of the item in that bundle or the original upload time.
+
+HTTP 400 on a manifest, parent, fallback host, index or block still stops
+that lookup. The existing bounds, redirect handling and HTTP 404 behavior
+remain in force. Pending, incomplete and conflicting results cannot produce
+a date. The regression data in `tests/fixtures/file-status-400.json` retains
+the two observed status codes, index results and the relevant block rows.
+The separate ChatGPT service pins its own verifier package. Its update
+requires a reviewed source import and another parity run.
+
+## Release 1.1.2 history
 
 The file-date checker now recognizes Arweave bundled data items. The old checker
 queried their identifiers as top-level transactions and reported 404 as a generic
-retryable failure. Both the website (including WebMCP/reports) and ChatGPT use the
-same versioned verifier source.
+retryable failure. The website and ChatGPT service used the same
+versioned verifier source for this release.
 
 On a status 404, a fixed GET query to `https://turbo-gateway.com/graphql` discovers
 the immediate parent. Validated parent IDs are followed up to four levels, with

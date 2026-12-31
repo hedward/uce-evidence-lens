@@ -1,3 +1,14 @@
+import {
+  reviewSnapshot,
+  hasTrainingSnapshot,
+  reviewTrainingPolicy,
+  trainingCoverage,
+  TRAINING_PROFILE,
+  hasSnapshot,
+  validPublicLink,
+  CURRENT_PUBLISHER,
+  CLAIM_COVERAGE,
+} from "./current-claims";
 import type { EvidenceCheck, UceRecord } from "../types/record";
 import { isPlainObject } from "../security/untrusted";
 import { retainBoundedPublicManifest } from "../records/manifest-compatibility";
@@ -176,7 +187,10 @@ export function validateExtendedDetails(
     throw new Error("Extended details do not match the reviewed public shape.");
   }
   for (const [key, value] of Object.entries(copyright)) {
-    if (textFields.has(key)) {
+    if (key === "fingerprintLink") {
+      if (!validPublicLink(value))
+        throw new Error("Unsupported public fingerprint declaration.");
+    } else if (textFields.has(key)) {
       if (!cleanText(value))
         throw new Error(
           "Extended text is not in the publisher's normalized form.",
@@ -304,6 +318,9 @@ async function recomputeReviewedManifest(
         "No reviewed runtime hash profile is enabled for this format. The original public manifest is required; Lens never hashes display defaults or publisher verification flags.",
     };
   let preimage: Record<string, unknown>;
+  let snapshot = false;
+  let trainingPolicy = false;
+  let fingerprintLink = false;
   const raw = record.publicManifest;
   const standard = ["1.0.0", "2.0.0"].includes(record.schemaVersion);
   const hybrid = ["2.0.0", "2.1.0"].includes(record.schemaVersion);
@@ -339,8 +356,8 @@ async function recomputeReviewedManifest(
         "A hybrid signature cannot be downgraded into a flat record.",
       );
     if (standard) {
-      if (compactJws) {
-        const header = readProtectedHeader(compactJws);
+      const header = compactJws ? readProtectedHeader(compactJws) : undefined;
+      if (header) {
         if (
           header.alg !== "ES256" ||
           header.crit !== undefined ||
@@ -352,12 +369,22 @@ async function recomputeReviewedManifest(
           );
       }
       preimage = standardHashInput(raw);
+      snapshot = reviewSnapshot(raw, header?.uceClaimParticulars);
+      trainingPolicy = reviewTrainingPolicy(raw, header?.uceTrainingPolicy);
     } else {
       if (!compactJws || !isExtendedHeader(readProtectedHeader(compactJws)))
         throw new Error(
           "The required Extended critical-signature profile is missing or unsupported.",
         );
       preimage = extendedHashInput(raw);
+      if (hasSnapshot(raw) || hasTrainingSnapshot(raw))
+        throw new Error(
+          "An Extended record cannot select a Standard declaration profile.",
+        );
+      fingerprintLink = Object.hasOwn(
+        object(object(raw.recordDetails).copyright),
+        "fingerprintLink",
+      );
     }
   } catch (error) {
     return {
@@ -374,14 +401,28 @@ async function recomputeReviewedManifest(
     : canonicalExtendedJson(preimage);
   const computedHash = await sha256Bytes(new TextEncoder().encode(canonical));
   const matches = computedHash === record.manifestHash;
-  const coverage = standard ? STANDARD_HASH_COVERAGE : EXTENDED_HASH_COVERAGE;
+  const coverage = trainingPolicy
+    ? trainingCoverage(snapshot)
+    : snapshot
+      ? CLAIM_COVERAGE
+      : standard
+        ? STANDARD_HASH_COVERAGE
+        : EXTENDED_HASH_COVERAGE;
   const hashProvenance = {
-    profile: standard
-      ? `cbyuce-standard-${hybrid ? "2.0" : "1.0"}-public-projection-81abec26`
-      : hybrid
-        ? "cbyuce-extended-2.1-81abec26"
-        : EXTENDED_HASH_PROFILE,
-    publisherRevision: "81abec2654ebd2f858ae4c6302a058ce7c1bb3de",
+    profile: trainingPolicy
+      ? `cbyuce-standard-${record.schemaVersion}-${TRAINING_PROFILE}`
+      : snapshot || fingerprintLink
+        ? `cbyuce-${record.schemaVersion}-${snapshot ? "claim-particulars" : "fingerprint-link"}-b8f9ff4d`
+        : standard
+          ? `cbyuce-standard-${hybrid ? "2.0" : "1.0"}-public-projection-81abec26`
+          : hybrid
+            ? "cbyuce-extended-2.1-81abec26"
+            : EXTENDED_HASH_PROFILE,
+    publisherRevision: trainingPolicy
+      ? CURRENT_PUBLISHER + "+local-training-policy-v1"
+      : snapshot || fingerprintLink
+        ? CURRENT_PUBLISHER
+        : "81abec2654ebd2f858ae4c6302a058ce7c1bb3de",
     computedHash,
     canonicalBytes: new TextEncoder().encode(canonical).byteLength,
     coverage,
@@ -405,6 +446,17 @@ async function recomputeReviewedManifest(
       };
     }
   }
+  // Current publisher examples are synthetic. Keep expanded coverage
+  // out of runtime passes until a genuine public record has been reviewed.
+  if (matches && (trainingPolicy || snapshot || fingerprintLink) && !hybrid)
+    return {
+      ...base,
+      status: "unsupported",
+      hashProvenance,
+      explanation:
+        "The projected digest matches. This additional declaration still needs a public qualification example. " +
+        coverage,
+    };
   return {
     ...base,
     status: matches ? "verified" : "mismatch",

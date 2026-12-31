@@ -365,6 +365,7 @@ function metadataUrl(base: string, path: string): URL {
 export async function verifyArweaveChronology(
   record: UceRecord,
   fetcher: FetchLike = fetch,
+  target: "manifest" | "file" = "manifest",
 ): Promise<EvidenceCheck> {
   const txId = record.arweaveTxId;
   if (!txId || !isArweaveId(txId)) {
@@ -387,6 +388,7 @@ export async function verifyArweaveChronology(
   let source = `${ARWEAVE_GATEWAY}/tx/${txId}/status`;
   try {
     let statusResult;
+    let rejectedFileStatus = false;
     for (;;) {
       const current = path[path.length - 1]!;
       const statusPath = `tx/${current}/status`;
@@ -398,9 +400,26 @@ export async function verifyArweaveChronology(
         {},
         deadline,
         metadataUrl(TURBO_GATEWAY, statusPath),
-      );
-      source = statusResult.url.toString();
-      if (statusResult.response.status !== 404) break;
+      ).catch((error: unknown) => {
+        // A bundled file can be rejected as a top-level transaction. Only
+        // its first direct lookup may use this path. Never reinterpret a
+        // manifest, parent, alternate gateway, index or block error.
+        if (
+          target === "file" &&
+          path.length === 1 &&
+          error instanceof AnchorResponseError &&
+          error.httpStatus === 400 &&
+          error.source === source
+        ) {
+          rejectedFileStatus = true;
+          return undefined;
+        }
+        throw error;
+      });
+      if (statusResult && statusResult.response.status !== 404) {
+        source = statusResult.url.toString();
+        break;
+      }
       source = arweaveIndexUrl(current).toString();
       const indexResult = await fetchGatewayJson(
         new URL(source),
@@ -415,6 +434,11 @@ export async function verifyArweaveChronology(
           "retryable",
         );
       const item = parseIndexedItem(indexResult.data, current);
+      if (!statusResult && (!item?.parent || !item.block))
+        throw new AnchorResponseError(
+          "The direct file lookup returned HTTP 400. The index did not supply both a parent and a block. The date remains unresolved.",
+          "retryable",
+        );
       if (!item?.parent)
         throw new AnchorResponseError(
           "The transaction status was not found, and the public index did not identify a parent bundle. Its date remains unresolved; this does not establish that the file is missing.",
@@ -438,6 +462,11 @@ export async function verifyArweaveChronology(
       );
     }
     const status = parseStatus(statusResult.data);
+    if (rejectedFileStatus && status.confirmations === 0)
+      return retryableCheck(
+        source,
+        "The file's parent transaction has no confirmations yet.",
+      );
     const rootId = path[path.length - 1]!;
     const blockPath = `block/hash/${status.blockHash}`;
     source = metadataUrl(ARWEAVE_GATEWAY, blockPath).toString();
@@ -555,6 +584,7 @@ export async function verifyFileArweaveChronology(
   verifier: (
     record: UceRecord,
     fetcher: FetchLike,
+    target: "file",
   ) => Promise<EvidenceCheck> = verifyArweaveChronology,
 ): Promise<EvidenceCheck> {
   const anchors = record.publicManifest?.anchors;
@@ -576,6 +606,6 @@ export async function verifyFileArweaveChronology(
   const fileRecord = { ...record, arweaveTxId: file.txId };
   delete fileRecord.reportedArweaveBlockTimestamp;
   delete fileRecord.reportedArweaveBlockHeight;
-  const result = await verifier(fileRecord, fetcher);
+  const result = await verifier(fileRecord, fetcher, "file");
   return { ...result, id: "file_anchor", label: "File transaction chronology" };
 }
