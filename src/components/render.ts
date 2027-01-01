@@ -1626,6 +1626,7 @@ export function renderApp(
       "div",
       { className: "footer__copy" },
       el("p", { text: "Immutable • Identifiable • Verifiable" }),
+      el("p", { text: `© ${new Date().getFullYear()} CbyUCE` }),
       el("p", {
         text: "Read-only reference verifier · no account · no upload · no legal determination",
       }),

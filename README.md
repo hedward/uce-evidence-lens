@@ -154,6 +154,10 @@ new hosting service; the ChatGPT MCP service runs separately on Cloud Run.
 The main Lens verification workflow remains browser-based. See
 [public-page validation](docs/CHATGPT-PUBLIC-PAGES.md).
 
+The app displays the current year when it renders. The script-free integration
+pages get their copyright year during `npm run build`. Rebuild and publish the
+static site after New Year to refresh those pages without editing the source.
+
 To preview these directory-index pages locally, run `npm run build`, then
 `npx vite preview`. Vite's development server can fall back to the root app
 for directory URLs under `public/`; the built preview and Cloudflare Pages
